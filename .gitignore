@@ -1,0 +1,25 @@
+.venv/
+.venv-perception/
+__pycache__/
+*.pyc
+.env
+
+# stray root-level pretrained weights — auto-downloaded by ultralytics,
+# unused by the pipeline (models/ holds the real trained checkpoints)
+/yolo11n.pt
+/yolo26n.pt
+
+# large/generated ML artifacts — reproducible via scripts/, not source.
+# See README.md "Reproduction" for how to regenerate each of these.
+datasets/
+training/
+videos/
+results/
+
+# perception_data_collection — large/generated artifacts, not source
+perception_data_collection/videos/raw/
+perception_data_collection/videos/clips/
+perception_data_collection/frames/sampled/
+perception_data_collection/frames/candidates/
+perception_data_collection/frames/rejected/
+perception_data_collection/frames/bins_review/

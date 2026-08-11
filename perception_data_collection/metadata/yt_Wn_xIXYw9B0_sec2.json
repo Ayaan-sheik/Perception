@@ -1,0 +1,14 @@
+{
+  "source_id": "yt_Wn_xIXYw9B0_sec2",
+  "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+  "youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+  "video_title": "RoboSub Underwater Livestream | Day 3",
+  "channel": "RoboNation",
+  "upload_date": "20260715",
+  "downloaded_file": "perception_data_collection/videos/raw/yt_Wn_xIXYw9B0_sec2.mp4",
+  "section_downloaded": "*06:40:00-06:42:00",
+  "reason": "systematic-search follow-up: coarse-probing (scripts/probe_livestream.py) found the D_BINS grid tile shows a genuinely different bins arrangement/camera angle starting ~t=23400s, distinct from the original sec1 sighting; this section captures that second viewpoint",
+  "resolution_cap": "720p",
+  "download_timestamp": "2026-08-08T15:07:00+00:00",
+  "found_via": "coarse probe at 10-min intervals across the full 8:06:15 stream, then confirmed at this exact section before download"
+}

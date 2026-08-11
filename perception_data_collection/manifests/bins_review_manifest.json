@@ -1,0 +1,553 @@
+[
+  {
+    "tile": "A_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      388,
+      403,
+      720,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/A_BINS/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120__f000000.jpg",
+    "t_in_crop_clip_s": 0.0,
+    "original_livestream_timestamp_s": 18964.0,
+    "original_livestream_timestamp_hms": "05:16:04.00",
+    "phash": "af7295e48d91641d"
+  },
+  {
+    "tile": "A_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      388,
+      403,
+      720,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/A_BINS/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120__f002520.jpg",
+    "t_in_crop_clip_s": 42.0,
+    "original_livestream_timestamp_s": 19006.0,
+    "original_livestream_timestamp_hms": "05:16:46.00",
+    "phash": "af7a95f40d956414"
+  },
+  {
+    "tile": "A_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      388,
+      403,
+      720,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/A_BINS/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120__f003480.jpg",
+    "t_in_crop_clip_s": 58.0,
+    "original_livestream_timestamp_s": 19022.0,
+    "original_livestream_timestamp_hms": "05:17:02.00",
+    "phash": "af7295e48d91651c"
+  },
+  {
+    "tile": "A_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      388,
+      403,
+      720,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/A_BINS/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120__f004440.jpg",
+    "t_in_crop_clip_s": 74.0,
+    "original_livestream_timestamp_s": 19038.0,
+    "original_livestream_timestamp_hms": "05:17:18.00",
+    "phash": "af6295f48d956415"
+  },
+  {
+    "tile": "A_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      388,
+      403,
+      720,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/A_BINS/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120__f005520.jpg",
+    "t_in_crop_clip_s": 92.0,
+    "original_livestream_timestamp_s": 19056.0,
+    "original_livestream_timestamp_hms": "05:17:36.00",
+    "phash": "af7295e48591651d"
+  },
+  {
+    "tile": "A_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      388,
+      403,
+      720,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/A_BINS/yt_Wn_xIXYw9B0_sec1__A_BINS_crop__0-120__f006720.jpg",
+    "t_in_crop_clip_s": 112.0,
+    "original_livestream_timestamp_s": 19076.0,
+    "original_livestream_timestamp_hms": "05:17:56.00",
+    "phash": "af6295f48d956514"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f000000.jpg",
+    "t_in_crop_clip_s": 0.0,
+    "original_livestream_timestamp_s": 18964.0,
+    "original_livestream_timestamp_hms": "05:16:04.00",
+    "phash": "ab97e17060361f17"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f002040.jpg",
+    "t_in_crop_clip_s": 34.0,
+    "original_livestream_timestamp_s": 18998.0,
+    "original_livestream_timestamp_hms": "05:16:38.00",
+    "phash": "ab97e07260371735"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f002280.jpg",
+    "t_in_crop_clip_s": 38.0,
+    "original_livestream_timestamp_s": 19002.0,
+    "original_livestream_timestamp_hms": "05:16:42.00",
+    "phash": "ea97e13261370717"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f003000.jpg",
+    "t_in_crop_clip_s": 50.0,
+    "original_livestream_timestamp_s": 19014.0,
+    "original_livestream_timestamp_hms": "05:16:54.00",
+    "phash": "ab97e13260371735"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f004440.jpg",
+    "t_in_crop_clip_s": 74.0,
+    "original_livestream_timestamp_s": 19038.0,
+    "original_livestream_timestamp_hms": "05:17:18.00",
+    "phash": "eb97e07221371636"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f004680.jpg",
+    "t_in_crop_clip_s": 78.0,
+    "original_livestream_timestamp_s": 19042.0,
+    "original_livestream_timestamp_hms": "05:17:22.00",
+    "phash": "af97e07221371535"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f004920.jpg",
+    "t_in_crop_clip_s": 82.0,
+    "original_livestream_timestamp_s": 19046.0,
+    "original_livestream_timestamp_hms": "05:17:26.00",
+    "phash": "ef97e07261331334"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f005040.jpg",
+    "t_in_crop_clip_s": 84.0,
+    "original_livestream_timestamp_s": 19048.0,
+    "original_livestream_timestamp_hms": "05:17:28.00",
+    "phash": "ab97e0726037153d"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f005160.jpg",
+    "t_in_crop_clip_s": 86.0,
+    "original_livestream_timestamp_s": 19050.0,
+    "original_livestream_timestamp_hms": "05:17:30.00",
+    "phash": "fb97c13f21329035"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f005280.jpg",
+    "t_in_crop_clip_s": 88.0,
+    "original_livestream_timestamp_s": 19052.0,
+    "original_livestream_timestamp_hms": "05:17:32.00",
+    "phash": "eb95c1366137903d"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f005520.jpg",
+    "t_in_crop_clip_s": 92.0,
+    "original_livestream_timestamp_s": 19056.0,
+    "original_livestream_timestamp_hms": "05:17:36.00",
+    "phash": "fa95c13768361335"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f005640.jpg",
+    "t_in_crop_clip_s": 94.0,
+    "original_livestream_timestamp_s": 19058.0,
+    "original_livestream_timestamp_hms": "05:17:38.00",
+    "phash": "fa91c13721371735"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f005760.jpg",
+    "t_in_crop_clip_s": 96.0,
+    "original_livestream_timestamp_s": 19060.0,
+    "original_livestream_timestamp_hms": "05:17:40.00",
+    "phash": "fa91c13760370776"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f005880.jpg",
+    "t_in_crop_clip_s": 98.0,
+    "original_livestream_timestamp_s": 19062.0,
+    "original_livestream_timestamp_hms": "05:17:42.00",
+    "phash": "ea91c1376d370574"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f006000.jpg",
+    "t_in_crop_clip_s": 100.0,
+    "original_livestream_timestamp_s": 19064.0,
+    "original_livestream_timestamp_hms": "05:17:44.00",
+    "phash": "8b97c172e1330737"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f006120.jpg",
+    "t_in_crop_clip_s": 102.0,
+    "original_livestream_timestamp_s": 19066.0,
+    "original_livestream_timestamp_hms": "05:17:46.00",
+    "phash": "bb97cd3e78300075"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f006240.jpg",
+    "t_in_crop_clip_s": 104.0,
+    "original_livestream_timestamp_s": 19068.0,
+    "original_livestream_timestamp_hms": "05:17:48.00",
+    "phash": "ea91c93f0c361735"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f006360.jpg",
+    "t_in_crop_clip_s": 106.0,
+    "original_livestream_timestamp_s": 19070.0,
+    "original_livestream_timestamp_hms": "05:17:50.00",
+    "phash": "8a95c13f7d32f070"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f006480.jpg",
+    "t_in_crop_clip_s": 108.0,
+    "original_livestream_timestamp_s": 19072.0,
+    "original_livestream_timestamp_hms": "05:17:52.00",
+    "phash": "ff97c1720032d03f"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f006600.jpg",
+    "t_in_crop_clip_s": 110.0,
+    "original_livestream_timestamp_s": 19074.0,
+    "original_livestream_timestamp_hms": "05:17:54.00",
+    "phash": "aa87c13e2d32f07c"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f006720.jpg",
+    "t_in_crop_clip_s": 112.0,
+    "original_livestream_timestamp_s": 19076.0,
+    "original_livestream_timestamp_hms": "05:17:56.00",
+    "phash": "fa97c13f0932f034"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec1__D_BINS_crop__0-120__f007080.jpg",
+    "t_in_crop_clip_s": 118.0,
+    "original_livestream_timestamp_s": 19082.0,
+    "original_livestream_timestamp_hms": "05:18:02.00",
+    "phash": "ee97c13e69369031"
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec2",
+    "parent_youtube_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "source_url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+    "video_title": "RoboSub Underwater Livestream | Day 3",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec2__D_BINS_crop__0-120.mp4",
+    "frame_path": "perception_data_collection/frames/bins_review/D_BINS/yt_Wn_xIXYw9B0_sec2__D_BINS_crop__0-120__f000000.jpg",
+    "t_in_crop_clip_s": 0.0,
+    "original_livestream_timestamp_s": 24000.0,
+    "original_livestream_timestamp_hms": "06:40:00.00",
+    "phash": "ef5a956491311b35"
+  }
+]

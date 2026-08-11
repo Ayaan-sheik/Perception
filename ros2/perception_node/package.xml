@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="http://download.ros.org/schema/package_format3.xsl"?>
+<package format="3">
+  <name>perception_node</name>
+  <version>0.1.0</version>
+  <description>
+    YOLO11-based AUV prop detector node (gate/buoy/bins/torpedo_board). Written against
+    the ROS 2 rclpy API but NOT RUN in this environment (no ROS 2 install available) — see
+    README.md.
+  </description>
+  <maintainer email="ayaansheik332@gmail.com">AUV Perception</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>vision_msgs</depend>
+  <depend>cv_bridge</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

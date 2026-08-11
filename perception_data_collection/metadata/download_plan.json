@@ -1,0 +1,85 @@
+{
+  "min_free_gb_floor": 5,
+  "videos": [
+    {
+      "source_id": "yt_j5FzyxXezUM",
+      "url": "https://www.youtube.com/watch?v=j5FzyxXezUM",
+      "title": "RoboSub 2022 | Finals with Underwater Footage | RoboNation",
+      "channel": "RoboNation",
+      "duration_s": 12213,
+      "upload_date": "20220924",
+      "sections": ["*00:40:43-00:43:13", "*01:41:46-01:44:16", "*02:42:50-02:45:20"],
+      "reason": "official finals underwater camera feed, sectioned across the run to sample different teams/props (shortened to 2.5min each for consistent transcode time)"
+    },
+    {
+      "source_id": "yt_Wn_xIXYw9B0",
+      "url": "https://www.youtube.com/watch?v=Wn_xIXYw9B0",
+      "title": "RoboSub Underwater Livestream | Day 3",
+      "channel": "RoboNation",
+      "duration_s": 29175,
+      "upload_date": "20260715",
+      "sections": ["*01:12:56-01:15:26", "*05:16:04-05:18:34"],
+      "reason": "most recent (2026) official underwater feed, sectioned across the day for run/lighting diversity (shortened to 2.5min x2 sections after an initial 4x6min attempt stalled on this network)"
+    },
+    {
+      "source_id": "yt_WVFAUVz8KUs",
+      "url": "https://www.youtube.com/watch?v=WVFAUVz8KUs",
+      "title": "RoboSub 2026 | Underwater Feed | Day 2",
+      "channel": "RoboNation",
+      "duration_s": 24121,
+      "upload_date": "20260714",
+      "sections": ["*01:20:24-01:22:54", "*05:21:37-05:24:07"],
+      "reason": "same event, different day than Day 3 stream, adds independent run diversity (shortened sections after an initial attempt stalled on this network)"
+    },
+    {
+      "source_id": "yt_FbCxjh5YnfE",
+      "url": "https://www.youtube.com/watch?v=FbCxjh5YnfE",
+      "title": "Palouse RoboSub Pool Test - Underwater Footage",
+      "channel": "RoboSub Club of the Palouse",
+      "duration_s": 98,
+      "upload_date": "20150518",
+      "sections": null,
+      "reason": "short, different small-team pool environment"
+    },
+    {
+      "source_id": "yt_V-gOZzkITTU",
+      "url": "https://www.youtube.com/watch?v=V-gOZzkITTU",
+      "title": "Cornell 2017 AUVSI RoboSub Competition Video",
+      "channel": "CornellAUV",
+      "duration_s": 180,
+      "upload_date": "20170628",
+      "sections": null,
+      "reason": "short, different venue/era; segment detector filters non-underwater portions"
+    },
+    {
+      "source_id": "yt_mkRYTtIHUdo",
+      "url": "https://www.youtube.com/watch?v=mkRYTtIHUdo",
+      "title": "The Underwater Robotics Team's RoboSub 2022 Vlog!",
+      "channel": "Ohio State Underwater Robotics",
+      "duration_s": 1149,
+      "upload_date": "20220815",
+      "sections": null,
+      "reason": "vlog, mostly non-underwater but cheap to mine for embedded pool-test clips"
+    },
+    {
+      "source_id": "yt_3fzhNAoAjaE",
+      "url": "https://www.youtube.com/watch?v=3fzhNAoAjaE",
+      "title": "Take a Deep Dive with this Autonomous Underwater Vehicle",
+      "channel": "Carnegie Mellon University",
+      "duration_s": 52,
+      "upload_date": "20260225",
+      "sections": null,
+      "reason": "different environment (CMU water tank), camera motion/lighting diversity"
+    },
+    {
+      "source_id": "yt_3okykEDN3YE",
+      "url": "https://www.youtube.com/watch?v=3okykEDN3YE",
+      "title": "KSU AUV Robosub 2025 Submission Video",
+      "channel": "KSU AUV Team",
+      "duration_s": 169,
+      "upload_date": "20250630",
+      "sections": null,
+      "reason": "official mission submission video, likely real onboard/pool footage"
+    }
+  ]
+}

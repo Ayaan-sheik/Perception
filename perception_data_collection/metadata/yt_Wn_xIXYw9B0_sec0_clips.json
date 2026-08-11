@@ -1,0 +1,22 @@
+[
+  {
+    "clip_file": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec0__seg0_0__0-74.mp4",
+    "source_id": "yt_Wn_xIXYw9B0_sec0",
+    "source_video": "perception_data_collection/videos/raw/yt_Wn_xIXYw9B0_sec0.mp4",
+    "segment_idx": 0,
+    "chunk_idx": 0,
+    "start_s": 0.0,
+    "end_s": 74.5,
+    "duration_s": 74.5
+  },
+  {
+    "clip_file": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec0__seg0_1__74-149.mp4",
+    "source_id": "yt_Wn_xIXYw9B0_sec0",
+    "source_video": "perception_data_collection/videos/raw/yt_Wn_xIXYw9B0_sec0.mp4",
+    "segment_idx": 0,
+    "chunk_idx": 1,
+    "start_s": 74.5,
+    "end_s": 149.0,
+    "duration_s": 74.5
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "source_video": "perception_data_collection/videos/raw/yt_mkRYTtIHUdo.mp4",
+  "heuristic": "blue_channel_dominance_v1",
+  "thresholds": {
+    "blue_ratio_thresh": 0.36,
+    "dark_floor": 15.0,
+    "bright_ceiling": 235.0,
+    "max_gap_s": 3,
+    "min_segment_s": 25
+  },
+  "n_samples": 1148,
+  "segments": [
+    {
+      "start_s": 856.9,
+      "end_s": 890.9,
+      "duration_s": 34.0,
+      "mean_blue_ratio": 0.3657,
+      "mean_brightness": 116.02,
+      "n_samples": 35
+    }
+  ]
+}

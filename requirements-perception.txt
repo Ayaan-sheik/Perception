@@ -1,0 +1,21 @@
+# Phase 2 perception stack — install into .venv-perception (Python 3.11), NOT the
+# repo's default .venv (Python 3.14, week1-only: opencv-python + numpy).
+#
+#   ~/.local/bin/python3.11 -m venv .venv-perception
+#   .venv-perception/bin/pip install --upgrade pip
+#   .venv-perception/bin/pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+#   .venv-perception/bin/pip install -r requirements-perception.txt
+#
+# torch/torchvision are installed separately above (CUDA build must match the
+# installed NVIDIA driver) rather than pinned here.
+
+ultralytics
+onnx
+onnxruntime-gpu
+albumentations
+pyyaml
+matplotlib
+seaborn
+roboflow
+python-dotenv
+opencv-python

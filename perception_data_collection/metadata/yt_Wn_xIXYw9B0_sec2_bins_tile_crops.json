@@ -1,0 +1,28 @@
+[
+  {
+    "tile": "A_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec2",
+    "source_video": "perception_data_collection/videos/raw/yt_Wn_xIXYw9B0_sec2.mp4",
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec2__A_BINS_crop__0-120.mp4",
+    "crop_rect_xyxy": [
+      388,
+      403,
+      720,
+      637
+    ],
+    "duration_s": 120.0
+  },
+  {
+    "tile": "D_BINS",
+    "source_id": "yt_Wn_xIXYw9B0_sec2",
+    "source_video": "perception_data_collection/videos/raw/yt_Wn_xIXYw9B0_sec2.mp4",
+    "crop_clip": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec2__D_BINS_crop__0-120.mp4",
+    "crop_rect_xyxy": [
+      748,
+      403,
+      1082,
+      637
+    ],
+    "duration_s": 120.0
+  }
+]

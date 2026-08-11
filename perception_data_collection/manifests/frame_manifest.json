@@ -1,0 +1,2202 @@
+[
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "dcddf32242c0f8b8",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000060.jpg",
+    "frame_timestamp_in_clip_s": 2.0,
+    "phash": "9713e56541c2d6f2",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000120.jpg",
+    "frame_timestamp_in_clip_s": 4.0,
+    "phash": "b8bee84c87d4c329",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000180.jpg",
+    "frame_timestamp_in_clip_s": 6.01,
+    "phash": "b33dad2a0c795895",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000240.jpg",
+    "frame_timestamp_in_clip_s": 8.01,
+    "phash": "c6f56913146dd983",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000300.jpg",
+    "frame_timestamp_in_clip_s": 10.01,
+    "phash": "869aa2bc35b53761",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000360.jpg",
+    "frame_timestamp_in_clip_s": 12.01,
+    "phash": "96a5a9ac2d2b2b8b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000420.jpg",
+    "frame_timestamp_in_clip_s": 14.01,
+    "phash": "c7853ad09ee60cb9",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000480.jpg",
+    "frame_timestamp_in_clip_s": 16.02,
+    "phash": "c464db3732e44e3c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000540.jpg",
+    "frame_timestamp_in_clip_s": 18.02,
+    "phash": "c62e997366cc9332",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000600.jpg",
+    "frame_timestamp_in_clip_s": 20.02,
+    "phash": "d65b4e8c19396666",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000660.jpg",
+    "frame_timestamp_in_clip_s": 22.02,
+    "phash": "d1462f309f192ec7",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000720.jpg",
+    "frame_timestamp_in_clip_s": 24.02,
+    "phash": "d34f4c64339b348e",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000780.jpg",
+    "frame_timestamp_in_clip_s": 26.03,
+    "phash": "91470e3363cc73e3",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000840.jpg",
+    "frame_timestamp_in_clip_s": 28.03,
+    "phash": "c619d9663bcc4633",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000900.jpg",
+    "frame_timestamp_in_clip_s": 30.03,
+    "phash": "d55c936bae32cc11",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f000960.jpg",
+    "frame_timestamp_in_clip_s": 32.03,
+    "phash": "c45995645b26bd3a",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001020.jpg",
+    "frame_timestamp_in_clip_s": 34.03,
+    "phash": "c51d632ab24dd565",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001080.jpg",
+    "frame_timestamp_in_clip_s": 36.04,
+    "phash": "c50dd922aaca71dd",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001140.jpg",
+    "frame_timestamp_in_clip_s": 38.04,
+    "phash": "c51893646f965973",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001200.jpg",
+    "frame_timestamp_in_clip_s": 40.04,
+    "phash": "c11e31ce71ce31ce",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001260.jpg",
+    "frame_timestamp_in_clip_s": 42.04,
+    "phash": "d55c77182aaaaaaa",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001320.jpg",
+    "frame_timestamp_in_clip_s": 44.04,
+    "phash": "c60d26cc666c676e",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001380.jpg",
+    "frame_timestamp_in_clip_s": 46.05,
+    "phash": "c41937ec93634cb3",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001440.jpg",
+    "frame_timestamp_in_clip_s": 48.05,
+    "phash": "840d1b9a7c6c6d79",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001500.jpg",
+    "frame_timestamp_in_clip_s": 50.05,
+    "phash": "d44b0d279b2c7633",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001560.jpg",
+    "frame_timestamp_in_clip_s": 52.05,
+    "phash": "d44f19269b0d6733",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001620.jpg",
+    "frame_timestamp_in_clip_s": 54.05,
+    "phash": "d14d223b4c33c7bc",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001680.jpg",
+    "frame_timestamp_in_clip_s": 56.06,
+    "phash": "d259cc6633db6498",
+    "filter_bucket": "candidates",
+    "suggested_tag": "target_present",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001740.jpg",
+    "frame_timestamp_in_clip_s": 58.06,
+    "phash": "d139391c4ccccfc3",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001800.jpg",
+    "frame_timestamp_in_clip_s": 60.06,
+    "phash": "d13e0a6d9659754a",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001860.jpg",
+    "frame_timestamp_in_clip_s": 62.06,
+    "phash": "d21d364b74976a85",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001920.jpg",
+    "frame_timestamp_in_clip_s": 64.06,
+    "phash": "c44a936d4c33cecd",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f001980.jpg",
+    "frame_timestamp_in_clip_s": 66.07,
+    "phash": "d72bdd0c9c8a3323",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002040.jpg",
+    "frame_timestamp_in_clip_s": 68.07,
+    "phash": "d333b971268e994c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002100.jpg",
+    "frame_timestamp_in_clip_s": 70.07,
+    "phash": "d7630c1c33365ed8",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002160.jpg",
+    "frame_timestamp_in_clip_s": 72.07,
+    "phash": "d44d36192c33dc73",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002220.jpg",
+    "frame_timestamp_in_clip_s": 74.07,
+    "phash": "d34c4d324bcc2e3b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002280.jpg",
+    "frame_timestamp_in_clip_s": 76.08,
+    "phash": "d1474c3172cf5c78",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002340.jpg",
+    "frame_timestamp_in_clip_s": 78.08,
+    "phash": "90474f3839c74e3e",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002400.jpg",
+    "frame_timestamp_in_clip_s": 80.08,
+    "phash": "c6195c6633ce649b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002460.jpg",
+    "frame_timestamp_in_clip_s": 82.08,
+    "phash": "c51c1aeb6594965b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002520.jpg",
+    "frame_timestamp_in_clip_s": 84.08,
+    "phash": "c836f44ab54caaad",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002580.jpg",
+    "frame_timestamp_in_clip_s": 86.09,
+    "phash": "d11933cfccce3c30",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002640.jpg",
+    "frame_timestamp_in_clip_s": 88.09,
+    "phash": "d0470f3931ce3be1",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002700.jpg",
+    "frame_timestamp_in_clip_s": 90.09,
+    "phash": "d147cc3a7351cd8c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002760.jpg",
+    "frame_timestamp_in_clip_s": 92.09,
+    "phash": "914ccc7336997366",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002820.jpg",
+    "frame_timestamp_in_clip_s": 94.09,
+    "phash": "d14c44331fdc3477",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_FbCxjh5YnfE",
+    "clip_path": "perception_data_collection/videos/clips/yt_FbCxjh5YnfE__seg0_0__0-97.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_FbCxjh5YnfE__seg0_0__0-97__f002880.jpg",
+    "frame_timestamp_in_clip_s": 96.1,
+    "phash": "d539118747c7ce8c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "c2731d98edc67b04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000060.jpg",
+    "frame_timestamp_in_clip_s": 2.0,
+    "phash": "c2b71c98edc23f0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000120.jpg",
+    "frame_timestamp_in_clip_s": 4.0,
+    "phash": "c6e31d98e9a47b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000180.jpg",
+    "frame_timestamp_in_clip_s": 6.0,
+    "phash": "c2739c98ede07b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000240.jpg",
+    "frame_timestamp_in_clip_s": 8.0,
+    "phash": "c2739c986fc67b04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000300.jpg",
+    "frame_timestamp_in_clip_s": 10.0,
+    "phash": "c0ab9d986dc66f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000360.jpg",
+    "frame_timestamp_in_clip_s": 12.0,
+    "phash": "c0b39d986fc17b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000420.jpg",
+    "frame_timestamp_in_clip_s": 14.0,
+    "phash": "c2bb9d986dc27b04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000540.jpg",
+    "frame_timestamp_in_clip_s": 18.0,
+    "phash": "c26719986dea3f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000600.jpg",
+    "frame_timestamp_in_clip_s": 20.0,
+    "phash": "c6639d98edc23b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 2
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000660.jpg",
+    "frame_timestamp_in_clip_s": 22.0,
+    "phash": "c1ef1998ece36e04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 2
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000720.jpg",
+    "frame_timestamp_in_clip_s": 24.0,
+    "phash": "c7739c98ecc13b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f000840.jpg",
+    "frame_timestamp_in_clip_s": 28.0,
+    "phash": "c2639d98edc27b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001020.jpg",
+    "frame_timestamp_in_clip_s": 34.0,
+    "phash": "c6e31c98edc47b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001080.jpg",
+    "frame_timestamp_in_clip_s": 36.0,
+    "phash": "c3231d98efc47b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001140.jpg",
+    "frame_timestamp_in_clip_s": 38.0,
+    "phash": "c32b9d986dc27b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001200.jpg",
+    "frame_timestamp_in_clip_s": 40.0,
+    "phash": "c3ab1d986dc26e25",
+    "filter_bucket": "candidates",
+    "suggested_tag": "target_present",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001260.jpg",
+    "frame_timestamp_in_clip_s": 42.0,
+    "phash": "c3bb9d986dc23a05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 2
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001320.jpg",
+    "frame_timestamp_in_clip_s": 44.0,
+    "phash": "c2bb9d986dc06f0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "target_present",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001440.jpg",
+    "frame_timestamp_in_clip_s": 48.0,
+    "phash": "c6e39c9869c67b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 3
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001500.jpg",
+    "frame_timestamp_in_clip_s": 50.0,
+    "phash": "c1b39d996ec17b04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001560.jpg",
+    "frame_timestamp_in_clip_s": 52.0,
+    "phash": "c7331c99edc23b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001620.jpg",
+    "frame_timestamp_in_clip_s": 54.0,
+    "phash": "c3731d98edc07b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001680.jpg",
+    "frame_timestamp_in_clip_s": 56.0,
+    "phash": "c6339d98edc47b04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001740.jpg",
+    "frame_timestamp_in_clip_s": 58.0,
+    "phash": "c63b9c986bc67b04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 2
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001860.jpg",
+    "frame_timestamp_in_clip_s": 62.0,
+    "phash": "c4bb9d1a6bc27b04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f001920.jpg",
+    "frame_timestamp_in_clip_s": 64.0,
+    "phash": "c49b9d196be26f04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f002040.jpg",
+    "frame_timestamp_in_clip_s": 68.0,
+    "phash": "c2bf9d1869c16f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f002100.jpg",
+    "frame_timestamp_in_clip_s": 70.0,
+    "phash": "c4bf9d186bc06b0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f002160.jpg",
+    "frame_timestamp_in_clip_s": 72.0,
+    "phash": "c0bb9d326dc47b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_0__0-74__f002220.jpg",
+    "frame_timestamp_in_clip_s": 74.0,
+    "phash": "c09b9d2a6fe07b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "c49b9c2a6fe07b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f000060.jpg",
+    "frame_timestamp_in_clip_s": 2.0,
+    "phash": "c0bb9c1a6fc67b04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 2
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f000360.jpg",
+    "frame_timestamp_in_clip_s": 12.0,
+    "phash": "c2bb9d186bc27b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f000900.jpg",
+    "frame_timestamp_in_clip_s": 30.0,
+    "phash": "c2bb9d986dc26a45",
+    "filter_bucket": "candidates",
+    "suggested_tag": "target_present",
+    "n_detections": 3
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f001140.jpg",
+    "frame_timestamp_in_clip_s": 38.0,
+    "phash": "c3b39d986fc06b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 3
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f001440.jpg",
+    "frame_timestamp_in_clip_s": 48.0,
+    "phash": "c0a39d986fe16f44",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f001500.jpg",
+    "frame_timestamp_in_clip_s": 50.0,
+    "phash": "80bb6d186fc83f25",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f001740.jpg",
+    "frame_timestamp_in_clip_s": 58.0,
+    "phash": "80bb6d1aedc06f25",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f001860.jpg",
+    "frame_timestamp_in_clip_s": 62.0,
+    "phash": "84bb6d18ebc03f25",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec0__seg0_1__74-149__f002160.jpg",
+    "frame_timestamp_in_clip_s": 72.0,
+    "phash": "80bb6d1acdc07f25",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "c1b798066ee03f4b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000060.jpg",
+    "frame_timestamp_in_clip_s": 2.0,
+    "phash": "c3b31c066ee85f0b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000120.jpg",
+    "frame_timestamp_in_clip_s": 4.0,
+    "phash": "c3bb990a6ec03e4b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000180.jpg",
+    "frame_timestamp_in_clip_s": 6.0,
+    "phash": "c1bf992266e03e4b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000300.jpg",
+    "frame_timestamp_in_clip_s": 10.0,
+    "phash": "c1b3980e66e83f4b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000360.jpg",
+    "frame_timestamp_in_clip_s": 12.0,
+    "phash": "c1bf980e6ec03e4b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000420.jpg",
+    "frame_timestamp_in_clip_s": 14.0,
+    "phash": "c1b3980e66ec6f4c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000480.jpg",
+    "frame_timestamp_in_clip_s": 16.0,
+    "phash": "c3b3990e6ec03e0f",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000660.jpg",
+    "frame_timestamp_in_clip_s": 22.0,
+    "phash": "87b8490bfcc17e07",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000720.jpg",
+    "frame_timestamp_in_clip_s": 24.0,
+    "phash": "87b8690facc27e07",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000780.jpg",
+    "frame_timestamp_in_clip_s": 26.0,
+    "phash": "85bb4908bec37e07",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000840.jpg",
+    "frame_timestamp_in_clip_s": 28.0,
+    "phash": "81af690ceec87e25",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000900.jpg",
+    "frame_timestamp_in_clip_s": 30.0,
+    "phash": "84b1490efec37e07",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f000960.jpg",
+    "frame_timestamp_in_clip_s": 32.0,
+    "phash": "86b96b0ceec27c07",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001020.jpg",
+    "frame_timestamp_in_clip_s": 34.0,
+    "phash": "8ca3493dcec87e07",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001080.jpg",
+    "frame_timestamp_in_clip_s": 36.0,
+    "phash": "84b3491deec87f06",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001140.jpg",
+    "frame_timestamp_in_clip_s": 38.0,
+    "phash": "81aa4b19eec97e07",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001200.jpg",
+    "frame_timestamp_in_clip_s": 40.0,
+    "phash": "90a3681befc87f24",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001260.jpg",
+    "frame_timestamp_in_clip_s": 42.0,
+    "phash": "80af6b3ccfc03f21",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001320.jpg",
+    "frame_timestamp_in_clip_s": 44.0,
+    "phash": "80ab4a3bedc27f06",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001380.jpg",
+    "frame_timestamp_in_clip_s": 46.0,
+    "phash": "c5bb4833aeca3f04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001440.jpg",
+    "frame_timestamp_in_clip_s": 48.0,
+    "phash": "c5bb6c2b9ec83b04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001500.jpg",
+    "frame_timestamp_in_clip_s": 50.0,
+    "phash": "81b768299ec83f27",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001560.jpg",
+    "frame_timestamp_in_clip_s": 52.0,
+    "phash": "88b76929dfc83f04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001620.jpg",
+    "frame_timestamp_in_clip_s": 54.0,
+    "phash": "80b74d29bec83f45",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001740.jpg",
+    "frame_timestamp_in_clip_s": 58.0,
+    "phash": "89b74829beca3f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001860.jpg",
+    "frame_timestamp_in_clip_s": 62.0,
+    "phash": "80bb4e299fc63f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f001920.jpg",
+    "frame_timestamp_in_clip_s": 64.0,
+    "phash": "81bf4b2b8ec23f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f002100.jpg",
+    "frame_timestamp_in_clip_s": 70.0,
+    "phash": "819f693b8ec83f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f002160.jpg",
+    "frame_timestamp_in_clip_s": 72.0,
+    "phash": "81af4b3b8cc27f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_0__0-74__f002220.jpg",
+    "frame_timestamp_in_clip_s": 74.0,
+    "phash": "80b7493bbcca3f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "80b7493bbdc83f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000240.jpg",
+    "frame_timestamp_in_clip_s": 8.0,
+    "phash": "80bf492bdec83f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000420.jpg",
+    "frame_timestamp_in_clip_s": 14.0,
+    "phash": "84b3483bcdce3f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000480.jpg",
+    "frame_timestamp_in_clip_s": 16.0,
+    "phash": "81bf4929dec83f03",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000540.jpg",
+    "frame_timestamp_in_clip_s": 18.0,
+    "phash": "81b34d2bdcce7a05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000600.jpg",
+    "frame_timestamp_in_clip_s": 20.0,
+    "phash": "81bf493becca3e01",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000660.jpg",
+    "frame_timestamp_in_clip_s": 22.0,
+    "phash": "819f693b9ec03e07",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000720.jpg",
+    "frame_timestamp_in_clip_s": 24.0,
+    "phash": "849b6922ddc63f45",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000780.jpg",
+    "frame_timestamp_in_clip_s": 26.0,
+    "phash": "84b36c23dfcc3f04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000840.jpg",
+    "frame_timestamp_in_clip_s": 28.0,
+    "phash": "80bf4b299ec83f46",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000900.jpg",
+    "frame_timestamp_in_clip_s": 30.0,
+    "phash": "84bb492b9fc23f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f000960.jpg",
+    "frame_timestamp_in_clip_s": 32.0,
+    "phash": "81b749299eca3f45",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001020.jpg",
+    "frame_timestamp_in_clip_s": 34.0,
+    "phash": "80bf493b9ec83f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001140.jpg",
+    "frame_timestamp_in_clip_s": 38.0,
+    "phash": "81bf693bdcc03e05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001200.jpg",
+    "frame_timestamp_in_clip_s": 40.0,
+    "phash": "80bf4929deca3f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001440.jpg",
+    "frame_timestamp_in_clip_s": 48.0,
+    "phash": "819e6b2bdcc23e23",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001500.jpg",
+    "frame_timestamp_in_clip_s": 50.0,
+    "phash": "81bf4829fec03f45",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001620.jpg",
+    "frame_timestamp_in_clip_s": 54.0,
+    "phash": "c0bf4b319ec83f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001740.jpg",
+    "frame_timestamp_in_clip_s": 58.0,
+    "phash": "80b34e23fcce3b0e",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001800.jpg",
+    "frame_timestamp_in_clip_s": 60.0,
+    "phash": "809f6a2bdec23f03",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001860.jpg",
+    "frame_timestamp_in_clip_s": 62.0,
+    "phash": "819f693bdec03f01",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001920.jpg",
+    "frame_timestamp_in_clip_s": 64.0,
+    "phash": "85b34b29dcce3c07",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f001980.jpg",
+    "frame_timestamp_in_clip_s": 66.0,
+    "phash": "80b7692b9eca3f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f002040.jpg",
+    "frame_timestamp_in_clip_s": 68.0,
+    "phash": "80b76b39dec23f04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f002100.jpg",
+    "frame_timestamp_in_clip_s": 70.0,
+    "phash": "81b74a39dec83f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f002160.jpg",
+    "frame_timestamp_in_clip_s": 72.0,
+    "phash": "81bf6b19cec83e21",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec1__seg0_1__74-149__f002220.jpg",
+    "frame_timestamp_in_clip_s": 74.0,
+    "phash": "84b36b29dec83f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "81b74c2b9dc93f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f000120.jpg",
+    "frame_timestamp_in_clip_s": 4.0,
+    "phash": "80b75c2bcdc07f0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f000360.jpg",
+    "frame_timestamp_in_clip_s": 12.0,
+    "phash": "81975c2bddc13e0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f000540.jpg",
+    "frame_timestamp_in_clip_s": 18.0,
+    "phash": "829f5c3acdc07b0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f000780.jpg",
+    "frame_timestamp_in_clip_s": 26.0,
+    "phash": "819f5c2acdc57b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f000840.jpg",
+    "frame_timestamp_in_clip_s": 28.0,
+    "phash": "82bf5e3acdc03b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f001200.jpg",
+    "frame_timestamp_in_clip_s": 40.0,
+    "phash": "849f5e3ac9c47b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f001320.jpg",
+    "frame_timestamp_in_clip_s": 44.0,
+    "phash": "c2b39cb84de07b0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f001380.jpg",
+    "frame_timestamp_in_clip_s": 46.0,
+    "phash": "c3b39d984ce17a0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f001440.jpg",
+    "frame_timestamp_in_clip_s": 48.0,
+    "phash": "c2b39cb84fe07b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f001860.jpg",
+    "frame_timestamp_in_clip_s": 62.0,
+    "phash": "c3b79cb94de06a0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f001980.jpg",
+    "frame_timestamp_in_clip_s": 66.0,
+    "phash": "c6b39cb869c27b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f002160.jpg",
+    "frame_timestamp_in_clip_s": 72.0,
+    "phash": "c3b595b84ce36a0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_0__0-74__f002220.jpg",
+    "frame_timestamp_in_clip_s": 74.0,
+    "phash": "c3a79cb94de06a0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "c3a79cb84fe06b0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000060.jpg",
+    "frame_timestamp_in_clip_s": 2.0,
+    "phash": "838f5a3acdc17f04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000240.jpg",
+    "frame_timestamp_in_clip_s": 8.0,
+    "phash": "81925c2bdfc57b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000300.jpg",
+    "frame_timestamp_in_clip_s": 10.0,
+    "phash": "859b582bdbc47b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000420.jpg",
+    "frame_timestamp_in_clip_s": 14.0,
+    "phash": "80bf582acdc47f0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000480.jpg",
+    "frame_timestamp_in_clip_s": 16.0,
+    "phash": "849b5a2acbc47f0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000540.jpg",
+    "frame_timestamp_in_clip_s": 18.0,
+    "phash": "8196582bdfc57b05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000780.jpg",
+    "frame_timestamp_in_clip_s": 26.0,
+    "phash": "8197582bddc07f25",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000840.jpg",
+    "frame_timestamp_in_clip_s": 28.0,
+    "phash": "85935829dbc57f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f000960.jpg",
+    "frame_timestamp_in_clip_s": 32.0,
+    "phash": "81935c2bdbc43f0d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f001080.jpg",
+    "frame_timestamp_in_clip_s": 36.0,
+    "phash": "819f782adbc07f21",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f001140.jpg",
+    "frame_timestamp_in_clip_s": 38.0,
+    "phash": "8097782bcbc47f2c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f001200.jpg",
+    "frame_timestamp_in_clip_s": 40.0,
+    "phash": "81975c2bcbc47f05",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f001380.jpg",
+    "frame_timestamp_in_clip_s": 46.0,
+    "phash": "81974d3bcec17f04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f001440.jpg",
+    "frame_timestamp_in_clip_s": 48.0,
+    "phash": "8197593acfc93f04",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f001500.jpg",
+    "frame_timestamp_in_clip_s": 50.0,
+    "phash": "81b7582bcfc93f08",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f001800.jpg",
+    "frame_timestamp_in_clip_s": 60.0,
+    "phash": "8097593acfc93f0c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f001860.jpg",
+    "frame_timestamp_in_clip_s": 62.0,
+    "phash": "80975c2adfc93f09",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_j5FzyxXezUM_sec2",
+    "clip_path": "perception_data_collection/videos/clips/yt_j5FzyxXezUM_sec2__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_j5FzyxXezUM_sec2__seg0_1__74-149__f001980.jpg",
+    "frame_timestamp_in_clip_s": 66.0,
+    "phash": "80b7583bcfc93f08",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "959cc1993b6a4b9c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000060.jpg",
+    "frame_timestamp_in_clip_s": 2.0,
+    "phash": "959499b74e4e391c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000120.jpg",
+    "frame_timestamp_in_clip_s": 4.0,
+    "phash": "959496966f4e6b30",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000180.jpg",
+    "frame_timestamp_in_clip_s": 6.01,
+    "phash": "95948336664f7933",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000240.jpg",
+    "frame_timestamp_in_clip_s": 8.01,
+    "phash": "9594c3706659b7c6",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000300.jpg",
+    "frame_timestamp_in_clip_s": 10.01,
+    "phash": "9594cb644b3896ed",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000360.jpg",
+    "frame_timestamp_in_clip_s": 12.01,
+    "phash": "949d936e69389663",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000420.jpg",
+    "frame_timestamp_in_clip_s": 14.01,
+    "phash": "9495912f693996da",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000480.jpg",
+    "frame_timestamp_in_clip_s": 16.02,
+    "phash": "9194b12d4f1b9e66",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000540.jpg",
+    "frame_timestamp_in_clip_s": 18.02,
+    "phash": "959c833f4f7890c9",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000600.jpg",
+    "frame_timestamp_in_clip_s": 20.02,
+    "phash": "c499959c267f6ac8",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000660.jpg",
+    "frame_timestamp_in_clip_s": 22.02,
+    "phash": "9499b5386f5390dc",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000720.jpg",
+    "frame_timestamp_in_clip_s": 24.02,
+    "phash": "8491da1d6536f25b",
+    "filter_bucket": "candidates",
+    "suggested_tag": "possible_bins",
+    "n_detections": 2
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000780.jpg",
+    "frame_timestamp_in_clip_s": 26.03,
+    "phash": "84919e5b6632699f",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000840.jpg",
+    "frame_timestamp_in_clip_s": 28.03,
+    "phash": "9491cc8b363bd23d",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000900.jpg",
+    "frame_timestamp_in_clip_s": 30.03,
+    "phash": "9491990d4e3a7bf1",
+    "filter_bucket": "candidates",
+    "suggested_tag": "target_present",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_mkRYTtIHUdo",
+    "clip_path": "perception_data_collection/videos/clips/yt_mkRYTtIHUdo__seg0_0__856-890.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_mkRYTtIHUdo__seg0_0__856-890__f000960.jpg",
+    "frame_timestamp_in_clip_s": 32.03,
+    "phash": "9491ec4e363b34d9",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec0__seg0_0__0-74__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "d483a9832b437f55",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec0__seg0_1__74-149__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "d483a9832b437f55",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "d487a9912f473f50",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74__f001200.jpg",
+    "frame_timestamp_in_clip_s": 20.0,
+    "phash": "d48789923f073f54",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74__f001440.jpg",
+    "frame_timestamp_in_clip_s": 24.0,
+    "phash": "d487a9932f473554",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74__f001680.jpg",
+    "frame_timestamp_in_clip_s": 28.0,
+    "phash": "d48789c32f473d1c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74__f002400.jpg",
+    "frame_timestamp_in_clip_s": 40.0,
+    "phash": "d4878b923b433d5c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74__f002760.jpg",
+    "frame_timestamp_in_clip_s": 46.0,
+    "phash": "d48789c23f473754",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74__f003000.jpg",
+    "frame_timestamp_in_clip_s": 50.0,
+    "phash": "d087a9833f433f54",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74__f003360.jpg",
+    "frame_timestamp_in_clip_s": 56.0,
+    "phash": "d487a9912f473f50",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_0__0-74__f004080.jpg",
+    "frame_timestamp_in_clip_s": 68.0,
+    "phash": "d48789923f473d54",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "d48789932f473d54",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149__f002400.jpg",
+    "frame_timestamp_in_clip_s": 40.0,
+    "phash": "d487c9933f477150",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149__f002640.jpg",
+    "frame_timestamp_in_clip_s": 44.0,
+    "phash": "d487e8d223073f5c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149__f002760.jpg",
+    "frame_timestamp_in_clip_s": 46.0,
+    "phash": "d587e8d23f073740",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149__f002880.jpg",
+    "frame_timestamp_in_clip_s": 48.0,
+    "phash": "d087a9932f473754",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149__f003120.jpg",
+    "frame_timestamp_in_clip_s": 52.0,
+    "phash": "d48789922f473f16",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_Wn_xIXYw9B0_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_Wn_xIXYw9B0_sec1__seg0_1__74-149__f003240.jpg",
+    "frame_timestamp_in_clip_s": 54.0,
+    "phash": "d087a9932f473754",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_WVFAUVz8KUs_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_WVFAUVz8KUs_sec0__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_WVFAUVz8KUs_sec0__seg0_0__0-74__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "d5d7af813a067921",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_WVFAUVz8KUs_sec0",
+    "clip_path": "perception_data_collection/videos/clips/yt_WVFAUVz8KUs_sec0__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_WVFAUVz8KUs_sec0__seg0_1__74-149__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "c5d7bf813a067921",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 1
+  },
+  {
+    "source_id": "yt_WVFAUVz8KUs_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_WVFAUVz8KUs_sec1__seg0_0__0-74.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_WVFAUVz8KUs_sec1__seg0_0__0-74__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "e4e65b993ba1e40c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  },
+  {
+    "source_id": "yt_WVFAUVz8KUs_sec1",
+    "clip_path": "perception_data_collection/videos/clips/yt_WVFAUVz8KUs_sec1__seg0_1__74-149.mp4",
+    "frame_path": "perception_data_collection/frames/sampled/yt_WVFAUVz8KUs_sec1__seg0_1__74-149__f000000.jpg",
+    "frame_timestamp_in_clip_s": 0.0,
+    "phash": "e4e65b993ba1e40c",
+    "filter_bucket": "candidates",
+    "suggested_tag": "general_underwater",
+    "n_detections": 0
+  }
+]

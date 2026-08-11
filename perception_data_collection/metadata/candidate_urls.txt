@@ -1,0 +1,9 @@
+# Candidate URLs selected in reports/video_candidates.md, for search_candidates.py validation
+https://www.youtube.com/watch?v=j5FzyxXezUM
+https://www.youtube.com/watch?v=Wn_xIXYw9B0
+https://www.youtube.com/watch?v=WVFAUVz8KUs
+https://www.youtube.com/watch?v=FbCxjh5YnfE
+https://www.youtube.com/watch?v=V-gOZzkITTU
+https://www.youtube.com/watch?v=mkRYTtIHUdo
+https://www.youtube.com/watch?v=3fzhNAoAjaE
+https://www.youtube.com/watch?v=3okykEDN3YE

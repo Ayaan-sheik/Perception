@@ -1,0 +1,14 @@
+{
+  "source_id": "yt_WVFAUVz8KUs_sec1",
+  "parent_youtube_url": "https://www.youtube.com/watch?v=WVFAUVz8KUs",
+  "youtube_url": "https://www.youtube.com/watch?v=WVFAUVz8KUs",
+  "video_title": "RoboSub 2026 | Underwater Feed | Day 2",
+  "channel": "RoboNation",
+  "upload_date": "20260714",
+  "downloaded_file": "perception_data_collection/videos/raw/yt_WVFAUVz8KUs_sec1.mp4",
+  "section_downloaded": "*05:21:37-05:24:07",
+  "reason": "same event, different day than Day 3 stream, adds independent run diversity (shortened sections after an initial attempt stalled on this network)",
+  "resolution_cap": "720p",
+  "download_timestamp": "2026-08-08T14:19:56.355602+00:00",
+  "file_size_bytes": 4510606
+}
