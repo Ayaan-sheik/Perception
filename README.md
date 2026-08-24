@@ -6,14 +6,18 @@ board detection, built for eventual deployment on a Jetson Orin NX.
 **Status**: this is an actively-built system, not a proposal. See `reports/` for what was
 actually measured (and what's explicitly `NOT RUN` and why).
 
-**The system currently ends at 2D object detection.** It does NOT yet implement — and none
-of the following exist anywhere in this repo, planned architecture aside — tracking,
-target-state management, stereo depth, 3D localization/bearing/range, bottom-camera optical
-flow, visual odometry, IMU/depth/altimeter fusion, an ESKF, or a world model. The ROS2
-pipeline (video replay → detector) publishes 2D detections only, and has been actually
-built, run, and tested end-to-end in a ROS 2 Humble container — see `ros2/perception_node/README.md`
-for the full runtime verification. See `reports/model_registry.md` for the active checkpoint
-and `reports/bins_data_plan.md` for why `bins` remains unsolved (data, not code).
+**The system currently ends at persistent 2D tracking.** It does NOT yet implement — and
+none of the following exist anywhere in this repo, planned architecture aside — a mission
+target-state machine (CANDIDATE/CONFIRMED/LOCKED), stereo depth, 3D localization/bearing/
+range, bottom-camera optical flow, visual odometry, IMU/depth/altimeter fusion, an ESKF, or a
+world model. A track ID means "the same observed object across frames" — it does NOT mean a
+known object in world coordinates. The ROS2 pipeline (video replay → detector → tracker)
+publishes persistent 2D tracks, and has been actually built, run, and tested end-to-end in a
+ROS 2 Humble container — see `ros2/perception_node/README.md` for the full runtime
+verification, and `reports/tracking_design_note.md` for the tracker selection rationale and
+honest, measured tracking-quality results (including a real limitation this footage exposes).
+See `reports/model_registry.md` for the active checkpoint and `reports/bins_data_plan.md`
+for why `bins` remains unsolved (data, not code).
 
 | Component | Status |
 |---|---|
@@ -22,10 +26,10 @@ and `reports/bins_data_plan.md` for why `bins` remains unsolved (data, not code)
 | ONNX export | IMPLEMENTED, TESTED (parity-checked) |
 | ROS2 video replay node | IMPLEMENTED, **TESTED** — see `ros2/perception_node/README.md` |
 | ROS2 detector node (2D only) | IMPLEMENTED, **ROS2 EXECUTED AND VERIFIED** (Humble, containerized) |
-| ROS2 tracking / track IDs | NOT IMPLEMENTED (Phase 2) |
+| ROS2 multi-object tracker (ByteTrack, 2D, no ReID) | IMPLEMENTED, **ROS2 EXECUTED AND VERIFIED** — see `reports/tracking_design_note.md` for measured limitations |
+| Target mission state machine (CANDIDATE/CONFIRMED/LOCKED) | NOT IMPLEMENTED (Phase 3) |
 | TensorRT / Jetson deployment | NOT RUN — see `reports/deployment_benchmark.md` |
 | Image quality assessment / underwater enhancement | NOT IMPLEMENTED |
-| Tracking / target state machine | NOT IMPLEMENTED |
 | Stereo depth / 3D localization / bearing-range | NOT IMPLEMENTED |
 | Bottom-camera optical flow / metric velocity | NOT IMPLEMENTED |
 | Visual odometry | NOT IMPLEMENTED |
@@ -61,9 +65,12 @@ requirements.txt            Week 1 deps (opencv-python, numpy) — untouched
 requirements-perception.txt Phase 2 deps — install into .venv-perception (see below)
 requirements-dev.txt        Test-only deps (pytest) — install alongside requirements-perception.txt
 scripts/                    All phase 2 scripts (dataset, training, export, benchmarking)
-perception/                 Reusable inference package (perception/detection/yolo_detector.py,
-                             perception/common/types.py) — the one inference code path CLI
-                             scripts, tests, and (intended to be) the ROS2 node share.
+perception/                 Reusable, non-ROS inference + tracking package:
+                               detection/yolo_detector.py — the one inference code path
+                                 CLI scripts, tests, and the ROS2 node share.
+                               tracking/multi_object_tracker.py — ByteTrack-based
+                                 multi-object tracker (Detection[] -> Track[]), no rclpy/
+                                 YOLO imports; see reports/tracking_design_note.md.
 tests/unit/                 pytest suite — see "Testing" below
 datasets/
   raw/                      Downloaded source datasets, as-is (see reports/dataset_report.md)
@@ -73,10 +80,12 @@ models/                     best.pt / best.onnx — always the currently PROMOTE
                              see reports/model_registry.md for which training run that is and why
 training/<run-name>/        ultralytics training run outputs (weights, curves, logs) — every
                              historical run is kept, not just the active one
-ros2/perception_node/       ROS 2 nodes (video replay + detector) — built, run, and tested
-                             in a containerized ROS 2 Humble env (ros2/docker/), see its README
+ros2/perception_node/       ROS 2 nodes (video replay + detector + tracker) — built, run,
+                             and tested in a containerized ROS 2 Humble env (ros2/docker/)
+ros2/auv_perception_msgs/   Custom TrackedObject2D(Array) messages (persistent tracks) —
+                             see reports/tracking_design_note.md for why a custom message
 ros2/docker/                 Dockerfile + docker-compose.yml for the ROS 2 dev/runtime environment
-reports/                    dataset/training/evaluation/failure/deployment reports;
+reports/                    dataset/training/evaluation/failure/deployment/tracking reports;
                              reports/model_registry.md is the source of truth for the active model
 ```
 
@@ -116,9 +125,11 @@ Put it in `.env` (gitignored): `ROBOFLOW_API_KEY=...`.
 ```
 
 All tests live under `tests/unit/` and run against `.venv-perception` (they import
-`ultralytics`/`imagehash`, which aren't in the base `.venv`). As of this writing: 13 tests,
-0 skipped. A skip here always means a missing optional dependency, never a silent pass —
-see each test's docstring for what it actually checks and why.
+`ultralytics`/`imagehash`, which aren't in the base `.venv`). As of this writing: 26 tests,
+0 skipped (13 from Phase 0/1 + 13 tracking tests, `test_tracking.py`/`test_tracking_stress.py`,
+covering stable IDs, temporary misses, long-disappearance removal, class-aware separation,
+and a documented crossing-tracks limitation). A skip here always means a missing optional
+dependency, never a silent pass — see each test's docstring for what it actually checks and why.
 
 ## Reproduction — full pipeline in order
 
@@ -209,6 +220,10 @@ checkpoint — the same failure reproduces re-exporting `v1_stratified`). See
 - `reports/failure_analysis.md` — what the model gets wrong and why
 - `reports/deployment_benchmark.md` — PyTorch/ONNX/TensorRT benchmarks (RTX 4050), Orin NX status
 - `reports/video_demo.md` — end-to-end video inference demo, real pipeline FPS, visual failure cases
+- `reports/tracking_design_note.md` — tracker (ByteTrack) selection rationale vs. SORT/
+  BoT-SORT/DeepSORT, the confidence-threshold interaction decision, a real semantics bug
+  found and fixed during validation, and honest measured tracking-quality results (including
+  a real, unresolved limitation on the current test footage)
 
 ## Known, stated limitations (see reports for detail)
 
@@ -222,5 +237,12 @@ checkpoint — the same failure reproduces re-exporting `v1_stratified`). See
   not simulated — but only against recorded video replay, never a physical camera, and only
   CPU inference (no GPU passthrough into the container in this phase). See
   `ros2/perception_node/README.md` for exact measured throughput/latency and its caveats.
+- Multi-object tracking (ByteTrack) works well when frame-to-frame box overlap exists (a
+  10-frame, zero-ID-switch sequence was observed on real footage), but on the specific test
+  video available (fast camera panning at ~10 FPS, apparent per-frame displacement often
+  exceeding object size), average track persistence is short — a real, measured limitation
+  of plain IoU-based tracking on this footage, not a simulated success. See
+  `reports/tracking_design_note.md` for the exact numbers and why camera-motion
+  compensation (deliberately out of scope) would be the fix.
 - TensorRT/Orin NX benchmarks, where present, were run on the dev machine's RTX 4050, never
   on Orin NX hardware — those numbers are explicitly not portable performance claims.

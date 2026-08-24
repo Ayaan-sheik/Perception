@@ -81,7 +81,21 @@ class DetectorNode(Node):
         self.declare_parameter("weights_path", default_weights_path())
         self.declare_parameter("image_topic", "/camera/front/image_raw")
         self.declare_parameter("detections_topic", "/perception/detections")
-        self.declare_parameter("conf_threshold", 0.25)
+        # Lowered from Phase 1's 0.25 (see Task 2.18 in the Phase 2 plan / this repo's
+        # tracking design note): ByteTrack's whole advantage over a plain IoU tracker is a
+        # second association pass using *low*-confidence detections to recover a track
+        # through a brief confidence dip (underwater contrast change, partial occlusion)
+        # instead of only ever seeing a fresh, unrelated high-confidence detection later.
+        # Filtering at 0.25 here would silently throw those away before TrackerNode ever
+        # sees them. Measured on videos/robosub_test_holdout.mp4 (100 frames): conf=0.25
+        # yields 141 detections; conf=0.1 yields 179 (38 extra, ~27% more) — mostly
+        # clustered in frames adjacent to already-detected instances of the same class
+        # (e.g. gate at frames 40-43, torpedo_board at 53-54, buoy at 75-77), consistent
+        # with genuine confidence dips rather than unrelated noise. /perception/detections
+        # is therefore noisier at this threshold than in Phase 1; /perception/tracks (the
+        # tracker's output) is the curated, identity-persistent topic downstream consumers
+        # should prefer — see ros2/perception_node/README.md.
+        self.declare_parameter("conf_threshold", 0.1)
         self.declare_parameter("imgsz", 640)
         self.declare_parameter("device", "")  # "" -> let ultralytics auto-select
 

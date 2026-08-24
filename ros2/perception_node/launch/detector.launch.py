@@ -5,7 +5,7 @@ the combined video+detector pipeline.
 
 Usage:
     ros2 launch perception_node detector.launch.py \\
-        image_topic:=/camera/front/image_raw conf_threshold:=0.25
+        image_topic:=/camera/front/image_raw conf_threshold:=0.1
 """
 
 from launch import LaunchDescription
@@ -51,7 +51,7 @@ def generate_launch_description():
             ),
             DeclareLaunchArgument("image_topic", default_value="/camera/front/image_raw"),
             DeclareLaunchArgument("detections_topic", default_value="/perception/detections"),
-            DeclareLaunchArgument("conf_threshold", default_value="0.25"),
+            DeclareLaunchArgument("conf_threshold", default_value="0.1"),
             DeclareLaunchArgument("imgsz", default_value="640"),
             DeclareLaunchArgument(
                 "device", default_value="", description="'' lets ultralytics auto-select."

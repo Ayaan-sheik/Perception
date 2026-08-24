@@ -18,12 +18,13 @@ setup(
     zip_safe=True,
     maintainer="AUV Perception",
     maintainer_email="ayaansheik332@gmail.com",
-    description="YOLO11 AUV prop detector + video replay ROS 2 nodes (gate/buoy/bins/torpedo_board). See README.md.",
+    description="YOLO11 AUV prop detector + ByteTrack tracker + video replay ROS 2 nodes (gate/buoy/bins/torpedo_board). See README.md.",
     license="MIT",
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [
             "detector_node = perception_node.detector_node:main",
+            "tracker_node = perception_node.tracker_node:main",
             "video_replay_node = perception_node.video_replay_node:main",
         ],
     },

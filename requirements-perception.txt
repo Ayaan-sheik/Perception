@@ -33,3 +33,8 @@ opencv-python~=5.0
 # silently skip in a fresh .venv-perception.
 imagehash~=4.3
 pillow~=12.3
+
+# used directly by perception/tracking/byte_tracker.py (Hungarian assignment for IoU
+# matching) — previously only present transitively via ultralytics, now a direct
+# dependency since perception/tracking imports it explicitly.
+scipy~=1.17

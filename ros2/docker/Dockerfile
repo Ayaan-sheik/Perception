@@ -10,9 +10,10 @@
 # This image intentionally does NOT duplicate the full ML training/eval stack
 # (requirements-perception.txt has albumentations, roboflow, onnx, matplotlib, seaborn,
 # imagehash, etc. — none of that is needed to *run* the detector). Only what
-# perception/detection/yolo_detector.py actually imports at inference time is installed
-# here: torch (CPU-only — no GPU passthrough plumbing in this phase, see README), numpy,
-# and ultralytics. cv_bridge/OpenCV come from the ROS apt packages, not pip.
+# perception/detection/yolo_detector.py and perception/tracking/ actually import at
+# runtime is installed here: torch (CPU-only — no GPU passthrough plumbing in this phase,
+# see README), numpy, ultralytics, and scipy (Hungarian assignment for tracking). cv_bridge/
+# OpenCV come from the ROS apt packages, not pip.
 #
 # Installed straight into the system Python (no venv): colcon generates each ROS node's
 # console_scripts entry point with a shebang pointing at the system interpreter
@@ -44,6 +45,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # failing at import with `RuntimeError: operator torchvision::nms does not exist`.
 RUN pip3 install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu \
     && pip3 install --no-cache-dir "ultralytics~=8.4"
+
+# scipy: used by perception/tracking/byte_tracker.py (Hungarian assignment, Phase 2).
+# Small, mature, standard for robotics stacks — not a heavyweight addition.
+# Pinned to ~=1.15, not host's ~=1.17 (requirements-perception.txt) — this container's
+# Python is 3.10 (ROS 2 Humble's system interpreter), and scipy>=1.16 dropped 3.10 support;
+# 1.15.3 is the newest version with a 3.10 wheel available.
+RUN pip3 install --no-cache-dir "scipy~=1.15.3"
 
 # ultralytics pulls in its own `opencv-python` wheel (built against NumPy 2.x) as a
 # transitive dependency, which silently shadows the apt `python3-opencv` package (pip

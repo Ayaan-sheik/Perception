@@ -78,7 +78,7 @@ def generate_launch_description():
                 description="Path to a .pt/.onnx checkpoint, or 'auto' to use "
                 "DetectorNode's own repo-relative default (models/best.pt).",
             ),
-            DeclareLaunchArgument("conf_threshold", default_value="0.25"),
+            DeclareLaunchArgument("conf_threshold", default_value="0.1"),
             DeclareLaunchArgument("imgsz", default_value="640"),
             DeclareLaunchArgument(
                 "device", default_value="", description="'' lets ultralytics auto-select."
