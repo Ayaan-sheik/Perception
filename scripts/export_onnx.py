@@ -23,6 +23,12 @@ def parse_args():
     p.add_argument("--opset", type=int, default=17)
     p.add_argument("--dynamic", action="store_true", help="Export with dynamic batch/shape axes.")
     p.add_argument("--half", action="store_true", help="Export FP16 ONNX (GPU-only).")
+    p.add_argument("--no-simplify", action="store_true",
+                    help="Skip onnxslim graph simplification. Use this if the parity check "
+                         "below reports FAIL — onnxslim (auto-updated by ultralytics as an "
+                         "unpinned requirement) has been observed to alter graph numerics "
+                         "enough to fail the parity check even though the unsimplified "
+                         "export matches PyTorch to ~1e-4. See reports/model_registry.md.")
     p.add_argument("--out", default=str(ROOT / "models" / "best.onnx"))
     return p.parse_args()
 
@@ -37,7 +43,7 @@ def main():
         opset=args.opset,
         dynamic=args.dynamic,
         half=args.half,
-        simplify=True,
+        simplify=not args.no_simplify,
     )
     exported_path = Path(exported_path)
     out_path = Path(args.out)
@@ -58,7 +64,13 @@ def main():
         pt_out = pt_model(dummy)[0] if isinstance(pt_model(dummy), (tuple, list)) else pt_model(dummy)
     pt_out_np = pt_out.detach().cpu().numpy()
 
-    providers = ["CUDAExecutionProvider", "CPUExecutionProvider"]
+    # Must match pt_model's actual device: comparing CPU-run PyTorch against a
+    # CUDAExecutionProvider ONNX Runtime session is not a fair parity check — the two
+    # backends' fp32 kernels diverge enough (observed: max abs diff ~1.4 on this GPU/driver)
+    # to look like an export bug when the export itself is fine (verified via CPU-vs-CPU:
+    # max abs diff ~0.002). ultralytics' export path runs the PyTorch side on CPU by
+    # default, so the ONNX side must too, or this check gives a false FAIL.
+    providers = ["CUDAExecutionProvider", "CPUExecutionProvider"] if next(pt_model.parameters()).is_cuda else ["CPUExecutionProvider"]
     sess = ort.InferenceSession(str(out_path), providers=providers)
     input_name = sess.get_inputs()[0].name
     onnx_out = sess.run(None, {input_name: dummy.cpu().numpy().astype(np.float32)})[0]

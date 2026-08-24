@@ -7,15 +7,29 @@
 #   .venv-perception/bin/pip install -r requirements-perception.txt
 #
 # torch/torchvision are installed separately above (CUDA build must match the
-# installed NVIDIA driver) rather than pinned here.
+# installed NVIDIA driver) rather than pinned here. Verified working on this machine
+# (RTX 4050, driver 610.57.04, 2026-08-24): torch 2.11.0+cu128, torchvision 0.26.0+cu128.
+#
+# Test-only dependencies (pytest, etc.) live in requirements-dev.txt, not here.
 
-ultralytics
-onnx
-onnxruntime-gpu
-albumentations
-pyyaml
-matplotlib
-seaborn
-roboflow
-python-dotenv
-opencv-python
+# Compatible-release pins (~=X.Y): allow patch updates, block accidental major/minor drift.
+# Exact versions installed and verified working on this machine (2026-08-24), for reference:
+#   ultralytics 8.4.127, onnx 1.22.0, onnxruntime-gpu 1.29.0, albumentations 2.0.8,
+#   pyyaml 6.0.3, matplotlib 3.11.1, seaborn 0.13.2, roboflow 1.4.1, python-dotenv 1.2.3,
+#   opencv-python 5.0.0.93, imagehash 4.3.2, pillow 12.3.0
+ultralytics~=8.4
+onnx~=1.22
+onnxruntime-gpu~=1.29
+albumentations~=2.0
+pyyaml~=6.0
+matplotlib~=3.11
+seaborn~=0.13
+roboflow~=1.4
+python-dotenv~=1.2
+opencv-python~=5.0
+
+# used directly by scripts/validate_dataset.py (perceptual-hash near-duplicate detection)
+# and tests/unit/test_dataset_validation.py — previously undeclared, causing those tests to
+# silently skip in a fresh .venv-perception.
+imagehash~=4.3
+pillow~=12.3

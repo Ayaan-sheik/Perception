@@ -1,0 +1,7 @@
+# Test-only dependencies. Install into .venv-perception alongside requirements-perception.txt
+# (tests import ultralytics/imagehash/etc. from there):
+#
+#   .venv-perception/bin/pip install -r requirements-perception.txt -r requirements-dev.txt
+#
+# Verified working on this machine (2026-08-24): pytest 8.4.2.
+pytest~=8.4

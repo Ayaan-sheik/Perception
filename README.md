@@ -6,6 +6,29 @@ board detection, built for eventual deployment on a Jetson Orin NX.
 **Status**: this is an actively-built system, not a proposal. See `reports/` for what was
 actually measured (and what's explicitly `NOT RUN` and why).
 
+**The system currently ends at 2D object detection.** It does NOT yet implement — and none
+of the following exist anywhere in this repo, planned architecture aside — tracking,
+target-state management, stereo depth, 3D localization/bearing/range, bottom-camera optical
+flow, visual odometry, IMU/depth/altimeter fusion, an ESKF, or a world model. The one ROS2
+node publishes 2D detections only. See `reports/model_registry.md` for the active checkpoint
+and `reports/bins_data_plan.md` for why `bins` remains unsolved (data, not code).
+
+| Component | Status |
+|---|---|
+| 2D object detection (gate/buoy/bins/torpedo_board) | IMPLEMENTED, TESTED |
+| `bins` class | **BLOCKED BY DATA** — 22 real instances, 0 in train (see below) |
+| ONNX export | IMPLEMENTED, TESTED (parity-checked) |
+| ROS2 detector node (2D only) | IMPLEMENTED, **NOT TESTED** — no ROS2 install on this machine |
+| TensorRT / Jetson deployment | NOT RUN — see `reports/deployment_benchmark.md` |
+| Image quality assessment / underwater enhancement | NOT IMPLEMENTED |
+| Tracking / target state machine | NOT IMPLEMENTED |
+| Stereo depth / 3D localization / bearing-range | NOT IMPLEMENTED |
+| Bottom-camera optical flow / metric velocity | NOT IMPLEMENTED |
+| Visual odometry | NOT IMPLEMENTED |
+| IMU / depth-sensor / altimeter integration | NOT IMPLEMENTED |
+| State estimation (ESKF) | NOT IMPLEMENTED |
+| World model | NOT IMPLEMENTED |
+
 ## Quick Demo
 
 Run the trained detector on any video with one command — auto-uses `models/best.pt` on the
@@ -32,15 +55,23 @@ week1_perception.py         Original Week 1 OpenCV demo — untouched, still use
 requirements.txt            Week 1 deps (opencv-python, numpy) — untouched
 
 requirements-perception.txt Phase 2 deps — install into .venv-perception (see below)
+requirements-dev.txt        Test-only deps (pytest) — install alongside requirements-perception.txt
 scripts/                    All phase 2 scripts (dataset, training, export, benchmarking)
+perception/                 Reusable inference package (perception/detection/yolo_detector.py,
+                             perception/common/types.py) — the one inference code path CLI
+                             scripts, tests, and (intended to be) the ROS2 node share.
+tests/unit/                 pytest suite — see "Testing" below
 datasets/
   raw/                      Downloaded source datasets, as-is (see reports/dataset_report.md)
   synthetic/                Compositing-generated synthetic data (clearly separate from real)
-  auv_props_v1/             Final merged YOLO-format dataset used for training
-models/                     best.pt / best.onnx / best_fp16.engine
-training/<run-name>/        ultralytics training run outputs (weights, curves, logs)
+  auv_props_v2_realonly/    Active dataset — clean provenance, used to train the active baseline
+models/                     best.pt / best.onnx — always the currently PROMOTED checkpoint;
+                             see reports/model_registry.md for which training run that is and why
+training/<run-name>/        ultralytics training run outputs (weights, curves, logs) — every
+                             historical run is kept, not just the active one
 ros2/perception_node/       ROS 2 node — written, NOT RUN (no ROS 2 on this machine)
-reports/                    dataset/training/evaluation/failure/deployment reports
+reports/                    dataset/training/evaluation/failure/deployment reports;
+                             reports/model_registry.md is the source of truth for the active model
 ```
 
 ## Environment setup
@@ -56,8 +87,14 @@ Two separate Python environments exist in this repo — do not mix them:
 ~/.local/bin/python3.11 -m venv .venv-perception
 .venv-perception/bin/pip install --upgrade pip
 .venv-perception/bin/pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
-.venv-perception/bin/pip install -r requirements-perception.txt
+.venv-perception/bin/pip install -r requirements-perception.txt -r requirements-dev.txt
 ```
+
+Direct dependency versions are pinned to a compatible release (`~=X.Y`) in
+`requirements-perception.txt`/`requirements-dev.txt`; the exact versions last verified
+working on this machine are recorded in a comment at the top of each file. torch/torchvision
+aren't pinned there (CUDA build must match the installed driver) — this machine's verified
+versions are in the same comment block.
 
 GPU used throughout: **NVIDIA RTX 4050 Laptop GPU, 6GB VRAM** (verified via
 `torch.cuda.is_available()`). There is no Jetson Orin NX in this environment — see
@@ -66,7 +103,26 @@ GPU used throughout: **NVIDIA RTX 4050 Laptop GPU, 6GB VRAM** (verified via
 A Roboflow API key is required to pull the Roboflow-hosted datasets in `download_data.py`.
 Put it in `.env` (gitignored): `ROBOFLOW_API_KEY=...`.
 
+## Testing
+
+```bash
+.venv-perception/bin/pytest
+```
+
+All tests live under `tests/unit/` and run against `.venv-perception` (they import
+`ultralytics`/`imagehash`, which aren't in the base `.venv`). As of this writing: 13 tests,
+0 skipped. A skip here always means a missing optional dependency, never a silent pass —
+see each test's docstring for what it actually checks and why.
+
 ## Reproduction — full pipeline in order
+
+The steps below reproduce the pipeline's history, including the original `v1_stratified`
+run (step 5) — kept as-is because it's what actually happened and `training/v1_stratified/`
+still exists. **It is not the active baseline.** `v1_stratified` was later found to have
+synthetic-data leakage (`reports/leakage_validation_auv_props_v1.md`); `v2_real_only`
+(trained on the leakage-fixed `datasets/auv_props_v2_realonly/`) is the current active
+model — see `reports/model_registry.md` for the promotion and hash verification, and
+`reports/dataset_integrity_status.md` for what "clean" does and doesn't mean here.
 
 ```bash
 # 1. Baseline inference (stock COCO YOLO11n — sanity-checks the pipeline; won't detect
@@ -92,7 +148,8 @@ Put it in `.env` (gitignored): `ROBOFLOW_API_KEY=...`.
 # 6. Evaluate on held-out test split
 .venv-perception/bin/python scripts/evaluate.py --weights training/v1_stratified/weights/best.pt
 
-# 7. Export + deploy path
+# 7. Export + deploy path (historical v1_stratified export shown for continuity with the
+#    steps above; see "Active baseline" below for the command actually used today)
 .venv-perception/bin/python scripts/export_onnx.py --weights training/v1_stratified/weights/best.pt
 .venv-perception/bin/python scripts/build_tensorrt.py --onnx models/best.onnx --precision fp16
 .venv-perception/bin/python scripts/benchmark.py \
@@ -100,9 +157,28 @@ Put it in `.env` (gitignored): `ROBOFLOW_API_KEY=...`.
     --engine models/best_fp16.engine
 ```
 
-Actual results for this build: `training/v1_stratified/`, `models/best.pt`, `models/best.onnx`.
-TensorRT engine was not built in this pass (see `reports/deployment_benchmark.md` for why
-and the exact commands to finish it).
+Historical results for the original build: `training/v1_stratified/` (kept intact, superseded,
+not deployed). TensorRT engine was not built in this pass (see `reports/deployment_benchmark.md`
+for why and the exact commands to finish it).
+
+### Active baseline: `v2_real_only`
+
+```bash
+# Promote a checkpoint to models/ (what was actually run for the current models/best.pt):
+cp training/v2_real_only/weights/best.pt models/best.pt
+.venv-perception/bin/python scripts/export_onnx.py --weights models/best.pt --no-simplify
+```
+
+`--no-simplify` is currently required: `ultralytics`' default `simplify=True` path
+auto-installs `onnxslim`, which has been observed to alter this model's ONNX graph enough to
+fail the script's own PyTorch-vs-ONNX parity check (verified independently of this
+checkpoint — the same failure reproduces re-exporting `v1_stratified`). See
+`reports/model_registry.md` for the measured parity numbers with and without this flag.
+
+- mAP50 **0.6616**, mAP50-95 **0.4321** · gate 0.8354 · buoy 0.9902 · **bins 0.0000** · torpedo_board 0.8206
+- `bins` remains **blocked by insufficient real training data** (22 real instances total, 0
+  in train) — this is a data problem, not something the next training run or hyperparameter
+  change will fix. See `reports/bins_data_plan.md`.
 
 ```bash
 # 8. Video demo (see Quick Demo above for the one-command version)
@@ -113,9 +189,17 @@ and the exact commands to finish it).
 
 ## Reports
 
+- `reports/model_registry.md` — **source of truth for the active checkpoint**: hashes,
+  provenance, promotion history, per-checkpoint metrics
 - `reports/dataset_report.md` — sources, licenses, class remapping, split methodology, QA results
+- `reports/dataset_integrity_status.md` — what's actually leakage-verified vs. a known,
+  unresolved limitation (near-duplicate cross-split frames)
+- `reports/bins_data_plan.md` — why `bins` is blocked by data, and what real data would fix it
 - `reports/training_report.md` — training configuration + run outcome
-- `reports/evaluation_report.md` — mAP/precision/recall/per-class AP/confusion matrix/speed
+- `reports/evaluation_report.md`, `reports/evaluation_report_v2_real_only.md`,
+  `reports/baseline_reverify_*.md` — mAP/precision/recall/per-class AP/confusion
+  matrix/speed, per checkpoint (see the "Report index" note in `model_registry.md` for how
+  these relate)
 - `reports/failure_analysis.md` — what the model gets wrong and why
 - `reports/deployment_benchmark.md` — PyTorch/ONNX/TensorRT benchmarks (RTX 4050), Orin NX status
 - `reports/video_demo.md` — end-to-end video inference demo, real pipeline FPS, visual failure cases
