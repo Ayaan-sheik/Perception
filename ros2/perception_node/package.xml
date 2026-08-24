@@ -4,9 +4,17 @@
   <name>perception_node</name>
   <version>0.1.0</version>
   <description>
-    YOLO11-based AUV prop detector node (gate/buoy/bins/torpedo_board). Written against
-    the ROS 2 rclpy API but NOT RUN in this environment (no ROS 2 install available) — see
-    README.md.
+    YOLO11-based AUV prop detector + video replay ROS 2 nodes (gate/buoy/bins/torpedo_board).
+    Built and executed against ROS 2 Humble in ros2/docker/ (see README.md) — not installed
+    on the host OS. detector_node.py is a thin adapter over the shared
+    perception/detection/yolo_detector.py; video_replay_node.py publishes recorded video as
+    sensor_msgs/Image so the pipeline can be exercised without a physical camera.
+
+    Python ML dependencies (torch, ultralytics — imported by perception/detection/
+    yolo_detector.py, which this package's detector_node depends on) are deliberately NOT
+    declared here: they are not ROS packages, and are provided by the environment/container
+    (see ros2/docker/Dockerfile), not by rosdep/apt. `rosdep install` only needs to resolve
+    the <depend>/<test_depend> tags below.
   </description>
   <maintainer email="ayaansheik332@gmail.com">AUV Perception</maintainer>
   <license>MIT</license>
@@ -15,6 +23,11 @@
   <depend>sensor_msgs</depend>
   <depend>vision_msgs</depend>
   <depend>cv_bridge</depend>
+  <depend>python3-opencv</depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
 
   <export>
     <build_type>ament_python</build_type>

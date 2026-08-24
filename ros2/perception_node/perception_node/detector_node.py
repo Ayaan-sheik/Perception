@@ -1,87 +1,118 @@
-"""
-YOLO11 AUV prop detector ROS 2 node. NOT RUN in this environment (no ROS 2 installed on
-this machine) — see ../README.md for status and install instructions.
+"""ROS 2 adapter around the shared perception.detection.yolo_detector.YoloDetector.
 
-Subscribes to a sensor_msgs/Image topic, runs the detector, publishes
-vision_msgs/Detection2DArray with class, confidence, 2D bbox, and the source image's
-timestamp. Does not publish depth/3D position — no depth source is wired up yet (see
-README.md "Adding depth later").
+Subscribes to a sensor_msgs/Image topic, converts to a numpy BGR frame via cv_bridge, runs
+the shared detector, and republishes vision_msgs/Detection2DArray (class, confidence, 2D
+bbox, source image's header). Contains no YOLO/ML implementation of its own — that lives in
+perception/detection/yolo_detector.py, the same module scripts/inference.py and the test
+suite use, so there is exactly one inference code path.
+
+Publishes 2D detections only. No depth/3D position/tracking is implemented here — see
+../README.md for what this node does and does not do, and why.
 """
+
+from pathlib import Path
 
 import rclpy
 from cv_bridge import CvBridge
 from rclpy.node import Node
+from rclpy.qos import QoSHistoryPolicy, QoSProfile, QoSReliabilityPolicy
 from sensor_msgs.msg import Image
 from vision_msgs.msg import Detection2D, Detection2DArray, ObjectHypothesisWithPose
+
+from perception.detection.yolo_detector import YoloDetector
+
+# Sensor-data-style QoS: best-effort, depth=1. A live camera/detection stream should never
+# build an ever-growing backlog — if the detector falls behind the publish rate, dropping
+# the stale frame and processing the newest one is the right behavior for a real-time
+# perception pipeline, not queuing every frame for eventual (increasingly late) processing.
+# See README.md "Queue/backpressure behavior" for the measured effect of this choice.
+STREAM_QOS = QoSProfile(
+    reliability=QoSReliabilityPolicy.BEST_EFFORT,
+    history=QoSHistoryPolicy.KEEP_LAST,
+    depth=1,
+)
+
+
+def default_weights_path() -> str:
+    """Resolves to <repo_root>/models/best.pt from perception's own install location —
+    never hardcodes a machine-specific path. Works whether `perception` is imported from
+    the host .venv-perception checkout or the ros2 container's /workspace mount, since both
+    put the actual repo root two directories above perception/__init__.py."""
+    import perception
+
+    repo_root = Path(perception.__file__).resolve().parent.parent
+    return str(repo_root / "models" / "best.pt")
+
+
+def detections_to_msg(detections, header) -> Detection2DArray:
+    """Pure conversion: perception.common.types.Detection[] -> vision_msgs/Detection2DArray.
+    Kept free of ROS node state (no `self`) so it's unit-testable without spinning a node.
+    Schema verified against the installed vision_msgs (`ros2 interface show
+    vision_msgs/msg/Detection2D`) — bbox.center is vision_msgs/Pose2D (position.x/y + theta),
+    not geometry_msgs/Pose, and ObjectHypothesis.class_id is a string.
+    """
+    out = Detection2DArray()
+    out.header = header
+
+    for det in detections:
+        x1, y1, x2, y2 = det.bbox_xyxy
+
+        msg = Detection2D()
+        msg.header = header
+        msg.bbox.center.position.x = (x1 + x2) / 2.0
+        msg.bbox.center.position.y = (y1 + y2) / 2.0
+        msg.bbox.size_x = x2 - x1
+        msg.bbox.size_y = y2 - y1
+
+        hyp = ObjectHypothesisWithPose()
+        hyp.hypothesis.class_id = det.class_name
+        hyp.hypothesis.score = float(det.confidence)
+        msg.results.append(hyp)
+
+        out.detections.append(msg)
+
+    return out
 
 
 class DetectorNode(Node):
     def __init__(self):
         super().__init__("perception_detector_node")
 
-        self.declare_parameter("weights_path", "models/best.pt")
-        self.declare_parameter("image_topic", "/camera/image_raw")
+        self.declare_parameter("weights_path", default_weights_path())
+        self.declare_parameter("image_topic", "/camera/front/image_raw")
         self.declare_parameter("detections_topic", "/perception/detections")
         self.declare_parameter("conf_threshold", 0.25)
         self.declare_parameter("imgsz", 640)
+        self.declare_parameter("device", "")  # "" -> let ultralytics auto-select
 
         weights_path = self.get_parameter("weights_path").value
         image_topic = self.get_parameter("image_topic").value
         detections_topic = self.get_parameter("detections_topic").value
         self.conf_threshold = self.get_parameter("conf_threshold").value
         self.imgsz = self.get_parameter("imgsz").value
+        device = self.get_parameter("device").value or None
 
         self.bridge = CvBridge()
-        self.model, self.class_names = self._load_backend(weights_path)
+        self.detector = YoloDetector(weights_path, device=device)
 
-        self.subscription = self.create_subscription(Image, image_topic, self._on_image, 10)
-        self.publisher = self.create_publisher(Detection2DArray, detections_topic, 10)
+        self.subscription = self.create_subscription(
+            Image, image_topic, self._on_image, STREAM_QOS
+        )
+        self.publisher = self.create_publisher(Detection2DArray, detections_topic, STREAM_QOS)
 
         self.get_logger().info(
-            f"perception_detector_node up: weights={weights_path} image_topic={image_topic} "
-            f"-> {detections_topic}"
+            f"perception_detector_node up: weights={weights_path} classes={list(self.detector.class_names.values())} "
+            f"image_topic={image_topic} -> {detections_topic}"
         )
-
-    def _load_backend(self, weights_path):
-        # PyTorch (.pt) backend by default. Swapping to ONNX/TensorRT for deployment just
-        # means loading a different backend here — ultralytics' YOLO() class transparently
-        # accepts .onnx/.engine paths too, so this same loader covers all three without a
-        # separate code path.
-        from ultralytics import YOLO
-
-        model = YOLO(weights_path)
-        return model, model.names
 
     def _on_image(self, msg: Image):
         cv_image = self.bridge.imgmsg_to_cv2(msg, desired_encoding="bgr8")
 
-        results = self.model.predict(
-            source=cv_image, conf=self.conf_threshold, imgsz=self.imgsz, verbose=False
-        )[0]
+        detections = self.detector.predict(
+            cv_image, conf=self.conf_threshold, imgsz=self.imgsz
+        )
 
-        out = Detection2DArray()
-        out.header = msg.header  # preserve the source image's timestamp/frame_id
-
-        for box in results.boxes:
-            x1, y1, x2, y2 = box.xyxy[0].tolist()
-            cls_id = int(box.cls[0])
-            conf = float(box.conf[0])
-
-            det = Detection2D()
-            det.header = msg.header
-            det.bbox.center.position.x = (x1 + x2) / 2.0
-            det.bbox.center.position.y = (y1 + y2) / 2.0
-            det.bbox.size_x = x2 - x1
-            det.bbox.size_y = y2 - y1
-
-            hyp = ObjectHypothesisWithPose()
-            hyp.hypothesis.class_id = self.class_names[cls_id]
-            hyp.hypothesis.score = conf
-            det.results.append(hyp)
-
-            out.detections.append(det)
-
-        self.publisher.publish(out)
+        self.publisher.publish(detections_to_msg(detections, msg.header))
 
 
 def main(args=None):

@@ -9,8 +9,10 @@ actually measured (and what's explicitly `NOT RUN` and why).
 **The system currently ends at 2D object detection.** It does NOT yet implement — and none
 of the following exist anywhere in this repo, planned architecture aside — tracking,
 target-state management, stereo depth, 3D localization/bearing/range, bottom-camera optical
-flow, visual odometry, IMU/depth/altimeter fusion, an ESKF, or a world model. The one ROS2
-node publishes 2D detections only. See `reports/model_registry.md` for the active checkpoint
+flow, visual odometry, IMU/depth/altimeter fusion, an ESKF, or a world model. The ROS2
+pipeline (video replay → detector) publishes 2D detections only, and has been actually
+built, run, and tested end-to-end in a ROS 2 Humble container — see `ros2/perception_node/README.md`
+for the full runtime verification. See `reports/model_registry.md` for the active checkpoint
 and `reports/bins_data_plan.md` for why `bins` remains unsolved (data, not code).
 
 | Component | Status |
@@ -18,7 +20,9 @@ and `reports/bins_data_plan.md` for why `bins` remains unsolved (data, not code)
 | 2D object detection (gate/buoy/bins/torpedo_board) | IMPLEMENTED, TESTED |
 | `bins` class | **BLOCKED BY DATA** — 22 real instances, 0 in train (see below) |
 | ONNX export | IMPLEMENTED, TESTED (parity-checked) |
-| ROS2 detector node (2D only) | IMPLEMENTED, **NOT TESTED** — no ROS2 install on this machine |
+| ROS2 video replay node | IMPLEMENTED, **TESTED** — see `ros2/perception_node/README.md` |
+| ROS2 detector node (2D only) | IMPLEMENTED, **ROS2 EXECUTED AND VERIFIED** (Humble, containerized) |
+| ROS2 tracking / track IDs | NOT IMPLEMENTED (Phase 2) |
 | TensorRT / Jetson deployment | NOT RUN — see `reports/deployment_benchmark.md` |
 | Image quality assessment / underwater enhancement | NOT IMPLEMENTED |
 | Tracking / target state machine | NOT IMPLEMENTED |
@@ -69,7 +73,9 @@ models/                     best.pt / best.onnx — always the currently PROMOTE
                              see reports/model_registry.md for which training run that is and why
 training/<run-name>/        ultralytics training run outputs (weights, curves, logs) — every
                              historical run is kept, not just the active one
-ros2/perception_node/       ROS 2 node — written, NOT RUN (no ROS 2 on this machine)
+ros2/perception_node/       ROS 2 nodes (video replay + detector) — built, run, and tested
+                             in a containerized ROS 2 Humble env (ros2/docker/), see its README
+ros2/docker/                 Dockerfile + docker-compose.yml for the ROS 2 dev/runtime environment
 reports/                    dataset/training/evaluation/failure/deployment reports;
                              reports/model_registry.md is the source of truth for the active model
 ```
@@ -212,6 +218,9 @@ checkpoint — the same failure reproduces re-exporting `v1_stratified`). See
 - `bins` and `torpedo_board` are severely underrepresented in real data; synthetic
   compositing (real crops on real backgrounds) was used to supplement them — see the
   dataset and failure-analysis reports for exactly how much this helped.
-- ROS 2 node is written but not run (no ROS 2 install on this machine).
+- ROS 2 nodes are built, run, and tested in a Humble container (`ros2/docker/`) — real,
+  not simulated — but only against recorded video replay, never a physical camera, and only
+  CPU inference (no GPU passthrough into the container in this phase). See
+  `ros2/perception_node/README.md` for exact measured throughput/latency and its caveats.
 - TensorRT/Orin NX benchmarks, where present, were run on the dev machine's RTX 4050, never
   on Orin NX hardware — those numbers are explicitly not portable performance claims.

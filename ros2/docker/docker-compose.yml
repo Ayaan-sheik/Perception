@@ -1,0 +1,14 @@
+services:
+  ros2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: auv-perception-ros2:humble
+    volumes:
+      # Mounts the whole repo (not just ros2/) so perception/ is importable via PYTHONPATH
+      # and models/, videos/ are reachable with the same relative paths used on the host.
+      - ../..:/workspace
+    working_dir: /workspace
+    network_mode: host
+    stdin_open: true
+    tty: true
