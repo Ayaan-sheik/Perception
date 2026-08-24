@@ -1,4 +1,4 @@
-# AUV Perception — Underwater Object Detection (Phase 2)
+# AUV Perception — Underwater Object Detection (Phase 3)
 
 Real-time RoboSub prop detector (YOLO11 / Ultralytics) for gate, buoy, bins, and torpedo
 board detection, built for eventual deployment on a Jetson Orin NX.
@@ -6,16 +6,23 @@ board detection, built for eventual deployment on a Jetson Orin NX.
 **Status**: this is an actively-built system, not a proposal. See `reports/` for what was
 actually measured (and what's explicitly `NOT RUN` and why).
 
-**The system currently ends at persistent 2D tracking.** It does NOT yet implement — and
-none of the following exist anywhere in this repo, planned architecture aside — a mission
-target-state machine (CANDIDATE/CONFIRMED/LOCKED), stereo depth, 3D localization/bearing/
-range, bottom-camera optical flow, visual odometry, IMU/depth/altimeter fusion, an ESKF, or a
-world model. A track ID means "the same observed object across frames" — it does NOT mean a
-known object in world coordinates. The ROS2 pipeline (video replay → detector → tracker)
-publishes persistent 2D tracks, and has been actually built, run, and tested end-to-end in a
-ROS 2 Humble container — see `ros2/perception_node/README.md` for the full runtime
-verification, and `reports/tracking_design_note.md` for the tracker selection rationale and
-honest, measured tracking-quality results (including a real limitation this footage exposes).
+**The system currently ends at temporally-validated 2D targets.** It does NOT yet
+implement — and none of the following exist anywhere in this repo, planned architecture
+aside — a mission-planner `LOCKED` state, stereo depth, 3D localization/bearing/range,
+bottom-camera optical flow, visual odometry, IMU/depth/altimeter fusion, an ESKF, or a world
+model. Three distinct concepts, in order: a **Detection** is one frame's class/confidence/
+bbox; a **Track** is a short-term image-plane association across a few frames (a track_id
+does NOT mean a known object in world coordinates, and Phase 2 measured heavy fragmentation
+on the current real test footage); a **Target** is a temporally validated perception-level
+object, produced by Phase 3's `TargetStateManager` once a track_id has been observed
+persistently/confidently enough (CANDIDATE → CONFIRMED → LOST) — CONFIRMED is a
+perception-confidence concept, not the same as a future mission-planner `LOCKED` state. The
+ROS2 pipeline (video replay → detector → tracker → target state) publishes temporally
+validated 2D targets, and has been actually built, run, and tested end-to-end in a ROS 2
+Humble container — see `ros2/perception_node/README.md` for the full runtime verification,
+`reports/tracking_design_note.md` for the tracker selection rationale and Phase 2's honest,
+measured tracking-quality results, and `perception/targets/state_manager.py` for the Phase 3
+state-machine rationale and its documented interaction with Phase 2's tracking limitation.
 See `reports/model_registry.md` for the active checkpoint and `reports/bins_data_plan.md`
 for why `bins` remains unsolved (data, not code).
 
@@ -27,7 +34,8 @@ for why `bins` remains unsolved (data, not code).
 | ROS2 video replay node | IMPLEMENTED, **TESTED** — see `ros2/perception_node/README.md` |
 | ROS2 detector node (2D only) | IMPLEMENTED, **ROS2 EXECUTED AND VERIFIED** (Humble, containerized) |
 | ROS2 multi-object tracker (ByteTrack, 2D, no ReID) | IMPLEMENTED, **ROS2 EXECUTED AND VERIFIED** — see `reports/tracking_design_note.md` for measured limitations |
-| Target mission state machine (CANDIDATE/CONFIRMED/LOCKED) | NOT IMPLEMENTED (Phase 3) |
+| Target state manager (CANDIDATE/CONFIRMED/LOST) | IMPLEMENTED, **ROS2 EXECUTED AND VERIFIED** — see below; real-footage confirmation rate is low because Phase 2's tracker fragmentation dominates, honestly reported, not hidden |
+| Mission-planner `LOCKED` state | NOT IMPLEMENTED |
 | TensorRT / Jetson deployment | NOT RUN — see `reports/deployment_benchmark.md` |
 | Image quality assessment / underwater enhancement | NOT IMPLEMENTED |
 | Stereo depth / 3D localization / bearing-range | NOT IMPLEMENTED |
@@ -65,12 +73,15 @@ requirements.txt            Week 1 deps (opencv-python, numpy) — untouched
 requirements-perception.txt Phase 2 deps — install into .venv-perception (see below)
 requirements-dev.txt        Test-only deps (pytest) — install alongside requirements-perception.txt
 scripts/                    All phase 2 scripts (dataset, training, export, benchmarking)
-perception/                 Reusable, non-ROS inference + tracking package:
+perception/                 Reusable, non-ROS inference + tracking + target-state package:
                                detection/yolo_detector.py — the one inference code path
                                  CLI scripts, tests, and the ROS2 node share.
                                tracking/multi_object_tracker.py — ByteTrack-based
                                  multi-object tracker (Detection[] -> Track[]), no rclpy/
                                  YOLO imports; see reports/tracking_design_note.md.
+                               targets/state_manager.py — Phase 3 TargetStateManager
+                                 (Track[] -> Target[]), CANDIDATE/CONFIRMED/LOST, no rclpy/
+                                 YOLO/tracking-algorithm imports.
 tests/unit/                 pytest suite — see "Testing" below
 datasets/
   raw/                      Downloaded source datasets, as-is (see reports/dataset_report.md)
@@ -125,11 +136,14 @@ Put it in `.env` (gitignored): `ROBOFLOW_API_KEY=...`.
 ```
 
 All tests live under `tests/unit/` and run against `.venv-perception` (they import
-`ultralytics`/`imagehash`, which aren't in the base `.venv`). As of this writing: 26 tests,
-0 skipped (13 from Phase 0/1 + 13 tracking tests, `test_tracking.py`/`test_tracking_stress.py`,
-covering stable IDs, temporary misses, long-disappearance removal, class-aware separation,
-and a documented crossing-tracks limitation). A skip here always means a missing optional
-dependency, never a silent pass — see each test's docstring for what it actually checks and why.
+`ultralytics`/`imagehash`, which aren't in the base `.venv`). As of this writing: 40 tests,
+0 skipped (13 from Phase 0/1 + 13 tracking tests, `test_tracking.py`/`test_tracking_stress.py`
++ 14 Phase 3 target-state tests, `test_target_state.py`, covering CANDIDATE/CONFIRMED/LOST
+transitions, candidate/lost timeouts and retention, confidence EMA, class-mismatch rejection,
+irregular timestamps, and documented non-reassociation across a tracker ID change). A skip
+here always means a missing optional dependency, never a silent pass — see each test's
+docstring for what it actually checks and why. ROS-side tests (25, run inside the ROS 2
+Humble container — see `ros2/perception_node/README.md`) are separate from this suite.
 
 ## Reproduction — full pipeline in order
 
@@ -224,6 +238,10 @@ checkpoint — the same failure reproduces re-exporting `v1_stratified`). See
   BoT-SORT/DeepSORT, the confidence-threshold interaction decision, a real semantics bug
   found and fixed during validation, and honest measured tracking-quality results (including
   a real, unresolved limitation on the current test footage)
+- `perception/targets/state_manager.py` (module docstring) — Phase 3 target-state design:
+  CANDIDATE/CONFIRMED/LOST transition rules, timing rationale (time-based, not frame-count-
+  based), identity/reassociation policy, and how Phase 2's tracking limitation interacts with
+  it. `ros2/perception_node/README.md` has the ROS-side Phase 3 topics/messages/parameters.
 
 ## Known, stated limitations (see reports for detail)
 
@@ -244,5 +262,14 @@ checkpoint — the same failure reproduces re-exporting `v1_stratified`). See
   of plain IoU-based tracking on this footage, not a simulated success. See
   `reports/tracking_design_note.md` for the exact numbers and why camera-motion
   compensation (deliberately out of scope) would be the fix.
+- Phase 3's target-state manager correctly implements time-based CANDIDATE/CONFIRMED/LOST
+  logic (verified by 14 deterministic core tests + 8 ROS integration tests), but on real
+  `videos/robosub_test_holdout.mp4` footage, confirmation rate is low (~3% of created
+  candidates confirmed, offline measurement over 100 frames — see
+  `scripts/eval_target_state.py`) because most upstream tracks live only 1-2 frames (the
+  Phase 2 limitation above) and never accumulate enough persistent observations to confirm.
+  This is the state machine correctly filtering unreliable tracks, not a Phase 3 bug — see
+  `perception/targets/state_manager.py` for the full honest account and why confirmation
+  thresholds were not lowered just to make this number look better.
 - TensorRT/Orin NX benchmarks, where present, were run on the dev machine's RTX 4050, never
   on Orin NX hardware — those numbers are explicitly not portable performance claims.

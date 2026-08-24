@@ -25,6 +25,7 @@ setup(
         "console_scripts": [
             "detector_node = perception_node.detector_node:main",
             "tracker_node = perception_node.tracker_node:main",
+            "target_state_node = perception_node.target_state_node:main",
             "video_replay_node = perception_node.video_replay_node:main",
         ],
     },

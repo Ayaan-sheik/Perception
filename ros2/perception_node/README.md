@@ -4,9 +4,11 @@
 not written-but-untested code — `colcon build`, `colcon test`, and a real end-to-end launch
 against an actual RoboSub video have all been executed and their results are recorded below
 (see "Runtime verification"). It has NOT been run on real ROS 2 hardware/robot. It implements
-**persistent 2D tracking** and nothing past it — no target mission state machine, no stereo
-depth, no 3D localization — see "Explicitly not implemented" at the bottom. A track ID means
-"the same observed object across frames," not "a known object in world coordinates."
+**temporally-validated 2D targets** and nothing past it — no mission-planner `LOCKED` state,
+no stereo depth, no 3D localization — see "Explicitly not implemented" at the bottom. A
+track ID means "the same observed object across frames," not "a known object in world
+coordinates"; a CONFIRMED target means "persistently/confidently observed enough to trust,"
+not "the mission planner selected this."
 
 ## What it does
 
@@ -20,6 +22,13 @@ video file -> VideoReplayNode -> sensor_msgs/Image -> DetectorNode -> vision_msg
                                                                         │
                                                                         ▼
                                                     auv_perception_msgs/TrackedObject2DArray
+                                                                        │
+                                                                        ▼
+                                                                TargetStateNode
+                                                        (perception/targets/state_manager.py)
+                                                                        │
+                                                                        ▼
+                                                       auv_perception_msgs/Target2DArray
 ```
 
 - `perception_node/video_replay_node.py` — publishes frames from a recorded video file as
@@ -40,9 +49,18 @@ video file -> VideoReplayNode -> sensor_msgs/Image -> DetectorNode -> vision_msg
   `auv_perception_msgs/TrackedObject2DArray` with persistent `track_id`, class, confidence,
   bbox, and lifecycle bookkeeping (age/hits/missed_frames). Contains no tracking algorithm
   of its own.
+- `perception_node/target_state_node.py` (**new, Phase 3**) — subscribes to
+  `auv_perception_msgs/TrackedObject2DArray`, converts to `perception.tracking.types.Track[]`,
+  runs the **shared** `perception.targets.state_manager.TargetStateManager` (a time-based
+  CANDIDATE/CONFIRMED/LOST state machine — see `perception/targets/state_manager.py`'s module
+  docstring for the full design rationale and its documented interaction with Phase 2's
+  tracking limitation), and publishes `auv_perception_msgs/Target2DArray`. Also runs a
+  wall-clock timer (`stale_check_period_sec`) so state keeps aging correctly even if the
+  upstream stream stops publishing entirely, not just on an empty message. Contains no
+  target-state logic of its own.
 
-None of these nodes implement a mission target state machine, depth, or anything past
-persistent 2D tracking — see the bottom of this file.
+None of these nodes implement a mission-planner `LOCKED` state, depth, or anything past
+temporally-validated 2D targets — see the bottom of this file.
 
 ## ROS 2 environment
 
@@ -126,6 +144,10 @@ ros2 launch perception_node replay_detector.launch.py \
 # Phase 2 pipeline (full: replay + detector + tracker):
 ros2 launch perception_node replay_tracking.launch.py \
     video_path:=/workspace/videos/robosub_test_holdout.mp4
+
+# Phase 3 pipeline (full: replay + detector + tracker + target-state):
+ros2 launch perception_node replay_targets.launch.py \
+    video_path:=/workspace/videos/robosub_test_holdout.mp4
 ```
 
 `weights_path` defaults to `models/best.pt` resolved relative to the `perception` package's
@@ -157,7 +179,8 @@ ros2 topic echo /perception/tracks --once
 |---|---|---|---|---|
 | `/camera/front/image_raw` | `sensor_msgs/msg/Image` | `video_replay_node` (or a future camera driver) | `perception_detector_node` | best-effort, `KEEP_LAST` depth=1 |
 | `/perception/detections` | `vision_msgs/msg/Detection2DArray` | `perception_detector_node` | `perception_tracker_node` | best-effort, `KEEP_LAST` depth=1 |
-| `/perception/tracks` | `auv_perception_msgs/msg/TrackedObject2DArray` | `perception_tracker_node` | (none in this phase) | best-effort, `KEEP_LAST` depth=1 |
+| `/perception/tracks` | `auv_perception_msgs/msg/TrackedObject2DArray` | `perception_tracker_node` | `perception_target_state_node` | best-effort, `KEEP_LAST` depth=1 |
+| `/perception/targets` | `auv_perception_msgs/msg/Target2DArray` | `perception_target_state_node` | (none in this phase) | best-effort, `KEEP_LAST` depth=1 |
 
 ## Track message (`auv_perception_msgs/msg/TrackedObject2D`)
 
@@ -186,6 +209,46 @@ uint32 missed_frames      # frames since the last successful match (0 for anythi
 
 No depth, bearing, range, or XYZ fields — deliberately out of scope, see the message file's
 own header comment.
+
+## Target message (`auv_perception_msgs/msg/Target2D`, Phase 3)
+
+A `Track` (above) is a short-term image-plane association that can fragment across only a
+couple of missed frames. A `Target` is a temporally *validated* perception-level object,
+produced by `perception_target_state_node` from a stream of `Track` observations over time —
+see `perception/targets/state_manager.py` for the exact CANDIDATE → CONFIRMED → LOST rule.
+`CONFIRMED` is a perception-confidence concept, **not** a mission concept — it is not the
+same as a future mission-planner `LOCKED` state (not implemented).
+
+```
+std_msgs/Header header
+uint8 CANDIDATE=0
+uint8 CONFIRMED=1
+uint8 LOST=2
+
+int32 target_id            # state-manager identity, 1:1 with source_track_id this phase
+int32 source_track_id      # the tracker identity this target's latest observation came from
+string class_name
+uint8 state
+
+float32 confidence          # raw detector confidence of the latest matched observation
+float32 smoothed_confidence # EMA of confidence over this target's observation history
+
+float32 center_x
+float32 center_y
+float32 width
+float32 height
+
+builtin_interfaces/Time first_seen
+builtin_interfaces/Time last_seen
+
+uint32 observation_count
+```
+
+Still no depth/bearing/range/XYZ. `perception_target_state_node` publishes CANDIDATE,
+CONFIRMED, and LOST targets — a CANDIDATE that expires before confirmation is removed
+silently and never appears here as LOST (Task 3.9); a CONFIRMED target that stops being
+observed is retained as LOST for `lost_retention_sec` so downstream consumers can
+distinguish "existed recently, currently not visible" from "never existed" (Task 3.8).
 
 ## QoS / backpressure (Task 1.13/2.19)
 
@@ -259,6 +322,43 @@ frame-drops) are in `reports/tracking_design_note.md`; summary:
 track identities that don't exist for this footage. See "DATASET / SENSOR DATA ISSUE" below
 for what would be needed and whether it's currently a blocker (it is not).
 
+### Phase 3 — target-state real replay evaluation (Task 3.22)
+
+Offline evaluation (`scripts/eval_target_state.py`, direct detector→tracker→target-state
+calls against every video frame, no ROS/frame-drop confound — same rationale as the Phase 2
+numbers above) over the same 100 frames of `videos/robosub_test_holdout.mp4`,
+`conf_threshold=0.1`, default `TargetStateManager` parameters:
+
+- **99 CANDIDATE targets created, 3 CONFIRMED (3.0% confirmation rate)**, 96
+  expired/never-confirmed.
+- **Mean time-to-confirm: 0.300s** (n=3) for the targets that did confirm.
+- **TargetStateManager.update() latency: mean 0.0196 ms, p95 0.0324 ms, max 0.0452 ms**
+  (n=100) — negligible, as expected for pure Python dict/dataclass bookkeeping with no
+  numerical work.
+
+This is the state machine working correctly on genuinely poor input, not a Phase 3 defect:
+Phase 2 measured mean track length ≈1.33 frames on this footage (see above), and Phase 3's
+default confirmation rule (`min_observations=3` within `confirmation_window_sec=0.75s`)
+requires more persistence than most tracks here ever provide. The 3 targets that did confirm
+did so quickly (0.3s) once a track was actually persistent enough — the logic itself is
+sound; it is filtering, correctly, almost everything this specific tracker output offers it.
+**Confirmation thresholds were deliberately not lowered to make this number look better** —
+see `perception/targets/state_manager.py`'s Task 3.23 note. Fixing the low confirmation rate
+on this footage means improving Phase 2's tracker (camera-motion compensation or ReID),
+which is out of scope for Phase 3 by design — see "Tracking limitation interaction" in the
+root `README.md` for the explicit recommendation this leads to.
+
+**ROS end-to-end** (Phase 3 pipeline, `replay_targets.launch.py`, containerized, live for
+~15s): `ros2 node list` showed all four nodes up
+(`/video_replay_node`, `/perception_detector_node`, `/perception_tracker_node`,
+`/perception_target_state_node`); `/perception/targets` carried real `Target2D` messages
+(e.g. `target_id: 419, source_track_id: 350, class_name: gate, state: 0 (CANDIDATE),
+confidence: 0.536, observation_count: 1`); measured rates: `/perception/detections` ~5.2-5.5
+Hz, `/perception/tracks` ~4.2-4.7 Hz, `/perception/targets` ~10.2-10.9 Hz (higher than its
+input rate because the `stale_check_period_sec=0.25s` wall-clock aging timer, Task 3.15,
+publishes independently of new track messages — not backlog; each publish reflects current
+state, nothing queues).
+
 ## Confidence threshold interaction (Task 2.18)
 
 `DetectorNode`'s `conf_threshold` default is **0.1** in Phase 2 (down from Phase 1's 0.25).
@@ -305,6 +405,17 @@ IoU-distance threshold, see `reports/tracking_design_note.md`), `low_conf_match_
 handling" below), `frame_rate` (default `30` — currently informational only, not used to
 rescale the Kalman filter).
 
+**`target_state_node`** (new, Phase 3): `tracks_topic` (default `/perception/tracks`),
+`targets_topic` (default `/perception/targets`), `min_observations` (default `3`),
+`confirmation_window_sec` (default `0.75`), `min_confidence` (default `0.3`),
+`candidate_timeout_sec` (default `0.75`), `lost_timeout_sec` (default `1.0`),
+`lost_retention_sec` (default `2.0`), `confidence_ema_alpha` (default `0.3`),
+`stale_check_period_sec` (default `0.25` — how often a wall-clock timer ages state when no
+new `/perception/tracks` message arrives at all; `0` disables the timer). All temporal
+parameters are **seconds**, not frame counts — see "Timing" in
+`perception/targets/state_manager.py`'s module docstring for why, and Task 3.5's rationale
+against repeating `tracker_node`'s `track_buffer` frame-count mistake.
+
 ## Timestamp handling (Task 2.10)
 
 Every published track's `header.stamp`/`frame_id` is copied unchanged from the
@@ -323,8 +434,11 @@ per-node for future use in rescaling this, but is not currently wired into the K
   publisher (a real camera driver, or `video_replay_node` started separately).
 - `launch/replay_detector.launch.py` — Phase 1 pipeline: `video_replay_node` +
   `detector_node`, no tracking. Unchanged, still works.
-- `launch/replay_tracking.launch.py` (**new, Phase 2**) — the full pipeline:
-  `video_replay_node` + `detector_node` + `tracker_node`, `video_path` required.
+- `launch/replay_tracking.launch.py` (Phase 2) — `video_replay_node` + `detector_node` +
+  `tracker_node`, `video_path` required.
+- `launch/replay_targets.launch.py` (**new, Phase 3**) — the full pipeline:
+  `video_replay_node` + `detector_node` + `tracker_node` + `target_state_node`,
+  `video_path` required.
 
 No launch file hardcodes a video path or a `/home/<user>/` path anywhere.
 
@@ -339,8 +453,9 @@ there is no depth source to test it against.
 
 ## Explicitly not implemented
 
-Target mission state machine (CANDIDATE/CONFIRMED/LOCKED — Phase 3), stereo depth, 3D
-localization, bearing/range, optical flow, visual odometry, IMU/pressure/altimeter
-integration, ESKF, world model, TensorRT/Jetson deployment, ReID/appearance-based
-re-identification, camera-motion compensation. None of these exist anywhere in this package
-or in `perception/`.
+A mission-planner `LOCKED` state (perception-confidence CONFIRMED is not the same as
+"the mission planner intentionally selected this target"), stereo depth, 3D localization,
+bearing/range, optical flow, visual odometry, IMU/pressure/altimeter integration, ESKF,
+world model, TensorRT/Jetson deployment, ReID/appearance-based re-identification, camera-
+motion compensation, cross-track-ID reassociation (see `perception/targets/state_manager.py`
+for why). None of these exist anywhere in this package or in `perception/`.
