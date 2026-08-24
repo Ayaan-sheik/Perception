@@ -84,10 +84,17 @@ class STrack:
         self.age = 0
         self.hits = 1
         self.time_since_update = 0
+        self.last_timestamp = None  # set on creation/each match by ByteTracker.update, Task 3.5.11
 
-    def predict(self):
+    def predict(self, dt: float = 1.0):
         self.age += 1
-        self.kf.predict()
+        self.kf.predict(dt=dt)
+
+    def compensate(self, matrix):
+        """Apply a valid global-motion transform to this track's predicted box (Task 3.5.8)
+        — called after predict(), before association, only when the caller has a valid
+        MotionEstimate for this frame (see ByteTracker.update)."""
+        self.kf.apply_motion_compensation(matrix)
 
     def update_matched(self, xyxy, score):
         """Called whenever this track (ACTIVE or TEMPORARILY_MISSED) is matched to a
@@ -157,15 +164,33 @@ class ByteTracker:
         self.active_tracks: list[STrack] = []  # ACTIVE state
         self.lost_tracks: list[STrack] = []  # TEMPORARILY_MISSED state
 
-    def update(self, dets) -> list[STrack]:
+    def update(self, dets, timestamp: float | None = None, global_motion=None) -> list[STrack]:
         # Detections below track_low_thresh are discarded entirely — see Task 2.18 for the
         # detector-side conf_threshold this depends on (must publish below track_low_thresh
         # for the low-confidence recovery stage to have anything to work with).
         high = [d for d in dets if d[1] >= self.track_high_thresh]
         low = [d for d in dets if self.track_low_thresh <= d[1] < self.track_high_thresh]
 
+        # Phase 3.5 GMC (Task 3.5.7-9): predict, then — only if the caller handed us a
+        # valid estimate — warp every track's predicted box by the same global transform
+        # before association. An invalid/absent estimate is a silent no-op fallback to
+        # plain ByteTrack, never a crash or a garbage transform applied blindly.
+        apply_gmc = global_motion is not None and global_motion.valid
         for t in self.active_tracks + self.lost_tracks:
-            t.predict()
+            # Task 3.5.11: predict using real elapsed time since this track's last
+            # update/creation, not a fixed one-frame step, when both timestamps are known.
+            # Falls back to dt=1.0 (Phase 2's exact original behavior) if either timestamp
+            # is missing (e.g. offline tests that don't pass timestamp) or non-positive
+            # (e.g. out-of-order/duplicate timestamps) — never divides, never goes negative.
+            dt = 1.0
+            if timestamp is not None and t.last_timestamp is not None:
+                measured = timestamp - t.last_timestamp
+                if measured > 0:
+                    dt = measured
+            t.predict(dt=dt)
+            if apply_gmc:
+                t.compensate(global_motion.matrix)
+            t.last_timestamp = timestamp
 
         # --- Stage 1: ACTIVE + TEMPORARILY_MISSED tracks vs high-confidence detections ---
         pool = self.active_tracks + self.lost_tracks
@@ -196,7 +221,9 @@ class ByteTracker:
         new_tracks = []
         for i in u_high:
             xyxy, score, class_id, class_name = high[i]
-            new_tracks.append(STrack(next(self._next_id), xyxy, score, class_id, class_name))
+            new_track = STrack(next(self._next_id), xyxy, score, class_id, class_name)
+            new_track.last_timestamp = timestamp
+            new_tracks.append(new_track)
 
         # --- Re-partition pool by state, drop tracks over the buffer limit ---
         self.active_tracks = [t for t in pool if t.state == TrackState.ACTIVE] + new_tracks

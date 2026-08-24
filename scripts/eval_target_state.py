@@ -27,6 +27,7 @@ def parse_args():
     p.add_argument("--conf", type=float, default=0.1, help="Matches detector_node.py's Phase 2 default.")
     p.add_argument("--imgsz", type=int, default=640)
     p.add_argument("--max-frames", type=int, default=100, help="Matches the Phase 2 design note's real-replay sample size.")
+    p.add_argument("--gmc", default=None, choices=[None, "ecc", "sparse_lk"], help="Phase 3.5: enable global motion compensation in the tracker.")
     return p.parse_args()
 
 
@@ -36,6 +37,13 @@ def main():
     detector = YoloDetector(args.weights)
     tracker = MultiObjectTracker()
     manager = TargetStateManager()
+
+    motion_estimator = None
+    if args.gmc is not None:
+        from perception.tracking.motion import build_motion_estimator
+
+        motion_estimator = build_motion_estimator(args.gmc)
+    prev_gray = None
 
     cap = cv2.VideoCapture(args.video)
     if not cap.isOpened():
@@ -59,7 +67,16 @@ def main():
             break
 
         detections = detector.predict(frame, conf=args.conf, imgsz=args.imgsz)
-        tracks = tracker.update(detections, timestamp=timestamp)
+
+        global_motion = None
+        if motion_estimator is not None:
+            gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+            if prev_gray is not None:
+                global_motion = motion_estimator.estimate(prev_gray, gray, exclude_boxes=[d.bbox_xyxy for d in detections])
+            prev_gray = gray
+            tracks = tracker.update(detections, timestamp=timestamp, global_motion=global_motion)
+        else:
+            tracks = tracker.update(detections, timestamp=timestamp)
 
         t0 = time.perf_counter()
         targets = manager.update(tracks, timestamp=timestamp)

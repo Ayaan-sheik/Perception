@@ -60,7 +60,18 @@ class MultiObjectTracker:
             self._trackers_by_class[class_id] = tracker
         return tracker
 
-    def update(self, detections: list[Detection], timestamp: float | None = None) -> list[Track]:
+    def update(
+        self,
+        detections: list[Detection],
+        timestamp: float | None = None,
+        global_motion=None,
+    ) -> list[Track]:
+        """global_motion: optional perception.tracking.motion.base.MotionEstimate for the
+        prev-frame -> this-frame transform (Phase 3.5, Task 3.5.7). Omitted or invalid
+        (`global_motion.valid is False`) is a no-op — behaves exactly like Phase 2/3's plain
+        ByteTrack. This class stays image-free either way: it only ever receives the
+        already-computed transform, never a frame (see perception/tracking/motion/'s module
+        docstring for why that responsibility lives outside the tracking core)."""
         by_class = defaultdict(list)
         for det in detections:
             by_class[det.class_id].append(
@@ -75,7 +86,7 @@ class MultiObjectTracker:
         tracks: list[Track] = []
         for class_id in classes_to_update:
             tracker = self._tracker_for_class(class_id)
-            stracks = tracker.update(by_class.get(class_id, []))
+            stracks = tracker.update(by_class.get(class_id, []), timestamp=timestamp, global_motion=global_motion)
             tracks.extend(_to_track(st, timestamp) for st in stracks)
         return tracks
 

@@ -41,9 +41,22 @@ class BoxKalmanFilter:
 
         self._R = np.eye(4) * 1.0  # measurement (detector bbox) noise
 
-    def predict(self) -> None:
-        self.state = self._F @ self.state
-        self.P = self._F @ self.P @ self._F.T + self._Q
+    def predict(self, dt: float = 1.0) -> None:
+        """dt: elapsed time (in "frames", i.e. multiples of the original 1-update()-per-
+        frame assumption) since the last predict()/update(). Default 1.0 reproduces the
+        exact original fixed-one-frame-per-call behavior (Phase 2) — callers that don't
+        pass real timestamps (offline tests, any caller not tracking wall-clock time) are
+        unaffected. Phase 3.5 Task 3.5.11: ByteTracker derives dt from consecutive
+        Detection timestamps when available (see byte_tracker.py), so a dropped frame or a
+        variable-rate stream predicts the correct real elapsed motion instead of always
+        stepping by one nominal frame."""
+        F = self._F.copy()
+        for i in range(4):
+            F[i, i + 4] = dt
+        Q = self._Q * max(dt, 1e-6)  # process noise accumulates with elapsed time, not per-call
+
+        self.state = F @ self.state
+        self.P = F @ self.P @ F.T + Q
         # A box can't have negative/zero size — clamp after predicting forward.
         self.state[2] = max(self.state[2], 1e-3)
         self.state[3] = max(self.state[3], 1e-3)
@@ -63,3 +76,23 @@ class BoxKalmanFilter:
     def xyxy(self) -> tuple[float, float, float, float]:
         cx, cy, w, h = self.state[:4]
         return (cx - w / 2.0, cy - h / 2.0, cx + w / 2.0, cy + h / 2.0)
+
+    def apply_motion_compensation(self, matrix) -> None:
+        """Warp the predicted box by a global camera-motion affine `matrix`
+        (((a,b,tx),(c,d,ty)), previous frame -> current frame — see
+        perception.tracking.motion.base.MotionEstimate) — Task 3.5.8. Called after
+        predict(), before this frame's IoU association, so a track whose object is roughly
+        static relative to the background survives a camera pan that would otherwise move
+        its box out from under the Kalman filter's own constant-velocity prediction.
+
+        Only called by the caller when the caller has already checked the estimate is
+        valid (see ByteTracker.update) — this method does not itself validate `matrix`."""
+        cx, cy, w, h = self.state[:4]
+        (a, b, tx), (c, d, ty) = matrix
+        new_cx = a * cx + b * cy + tx
+        new_cy = c * cx + d * cy + ty
+        scale = ((a * a + c * c) ** 0.5 + (b * b + d * d) ** 0.5) / 2.0
+        self.state[0] = new_cx
+        self.state[1] = new_cy
+        self.state[2] = max(w * scale, 1e-3)
+        self.state[3] = max(h * scale, 1e-3)

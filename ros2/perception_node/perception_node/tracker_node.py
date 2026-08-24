@@ -5,12 +5,23 @@ calls the shared tracker, converts the resulting Track[] to
 auv_perception_msgs/TrackedObject2DArray, and publishes. Contains no tracking algorithm of
 its own — that lives in perception/tracking/, the same module tests/unit/test_tracking*.py
 exercise directly, without ROS.
+
+Phase 3.5 (Task 3.5.6/3.5.21/3.5.22): optionally also subscribes to the source image topic
+to feed perception/tracking/motion/ global motion compensation. Image/detections pairing
+uses exact header.stamp matching (DetectorNode copies the source image's header onto its
+Detection2DArray unchanged, so an exact match is always possible when both messages have
+actually arrived) rather than message_filters' ApproximateTimeSynchronizer — deterministic,
+no slop-tolerance tuning needed, and a single-slot "latest image" cache (never unbounded)
+means a missing/mismatched image is just a fallback to no GMC this frame, never a block.
 """
 
+import cv2
 import rclpy
 from auv_perception_msgs.msg import TrackedObject2D, TrackedObject2DArray
+from cv_bridge import CvBridge
 from rclpy.node import Node
 from rclpy.qos import QoSHistoryPolicy, QoSProfile, QoSReliabilityPolicy
+from sensor_msgs.msg import Image
 from vision_msgs.msg import Detection2DArray
 
 from perception.common.types import Detection
@@ -84,8 +95,10 @@ def tracks_to_msg(tracks, header) -> TrackedObject2DArray:
 
 
 class TrackerNode(Node):
-    def __init__(self):
-        super().__init__("perception_tracker_node")
+    def __init__(self, **kwargs):
+        """**kwargs forwarded to rclpy.node.Node (e.g. `parameter_overrides=[...]`) so
+        tests can enable GMC without a launch file — see test_tracker_node.py."""
+        super().__init__("perception_tracker_node", **kwargs)
 
         self.declare_parameter("detections_topic", "/perception/detections")
         self.declare_parameter("tracks_topic", "/perception/tracks")
@@ -94,18 +107,29 @@ class TrackerNode(Node):
         self.declare_parameter("match_thresh", 0.2)  # min IoU, see perception/tracking/byte_tracker.py docstring
         self.declare_parameter("low_conf_match_thresh", 0.5)
         self.declare_parameter("track_buffer", 30)
-        # NOT currently used to rescale the Kalman filter (see
-        # perception/tracking/kalman.py — a fixed one-step-per-update() model). Exposed
-        # here per Task 2.10 so the fixed-frame-spacing assumption is at least
-        # configurable/documented rather than silently hardcoded: track_buffer is a count
-        # of *processed update() calls*, not wall-clock seconds, and if the incoming
-        # detection rate varies (dropped frames, variable replay rate), the effective time
-        # tolerance of track_buffer scales with it, not with real elapsed time. See
-        # ../README.md "Timestamp handling" for the measured effect of this on real replay.
-        self.declare_parameter("frame_rate", 30)
+        # track_buffer is a count of *processed update() calls* a lost track survives, not
+        # wall-clock seconds (Task 3.5.12: considered converting to track_buffer_sec: kept
+        # as an update-call count — the real risk this parameter was meant to guard against,
+        # a variable frame rate distorting how much real motion happened between calls, is
+        # now handled directly by the Kalman filter's own dt-aware predict() below, so a
+        # second wall-clock-based lifecycle knob would be redundant complexity, not a fix
+        # for a real remaining gap; deferring track_buffer_sec is a deliberate decision, not
+        # an oversight).
+        #
+        # frame_rate (Phase 2's declared-but-unused parameter) is REMOVED, not renamed: the
+        # Kalman filter previously always advanced by one fixed nominal frame per predict()
+        # regardless of real elapsed time. Task 3.5.11 replaced that with `dt` derived from
+        # consecutive Detection2DArray header.stamp values (see
+        # perception/tracking/byte_tracker.py), which is strictly more accurate than any
+        # static configured frame rate and needs no parameter — a dropped frame or a
+        # variable-rate stream now predicts the correct real elapsed motion automatically.
+        self.declare_parameter("image_topic", "/camera/front/image_raw")
+        self.declare_parameter("gmc", "none")  # "none" | "ecc" | "sparse_lk" — Phase 3.5 Task 3.5.21
 
         detections_topic = self.get_parameter("detections_topic").value
         tracks_topic = self.get_parameter("tracks_topic").value
+        image_topic = self.get_parameter("image_topic").value
+        gmc = self.get_parameter("gmc").value
 
         self.tracker = MultiObjectTracker(
             track_high_thresh=self.get_parameter("track_high_thresh").value,
@@ -114,6 +138,20 @@ class TrackerNode(Node):
             low_conf_match_thresh=self.get_parameter("low_conf_match_thresh").value,
             track_buffer=self.get_parameter("track_buffer").value,
         )
+
+        self.motion_estimator = None
+        self.bridge = None
+        self._latest_image_gray = None
+        self._latest_image_stamp = None
+        self._prev_gray = None
+        if gmc != "none":
+            from perception.tracking.motion import build_motion_estimator
+
+            self.motion_estimator = build_motion_estimator(gmc)
+            self.bridge = CvBridge()
+            self.image_subscription = self.create_subscription(
+                Image, image_topic, self._on_image, STREAM_QOS
+            )
 
         self.subscription = self.create_subscription(
             Detection2DArray, detections_topic, self._on_detections, STREAM_QOS
@@ -124,13 +162,35 @@ class TrackerNode(Node):
             f"perception_tracker_node up: {detections_topic} -> {tracks_topic} "
             f"(track_high_thresh={self.get_parameter('track_high_thresh').value}, "
             f"track_low_thresh={self.get_parameter('track_low_thresh').value}, "
-            f"track_buffer={self.get_parameter('track_buffer').value})"
+            f"track_buffer={self.get_parameter('track_buffer').value}, gmc={gmc})"
         )
+
+    def _on_image(self, msg: Image):
+        # Single-slot cache only (Task 3.5.22): always overwritten by the newest image,
+        # never accumulated — matches the BEST_EFFORT/KEEP_LAST(1) QoS this whole pipeline
+        # already uses, and bounds memory regardless of image or detection rate.
+        cv_image = self.bridge.imgmsg_to_cv2(msg, desired_encoding="bgr8")
+        self._latest_image_gray = cv2.cvtColor(cv_image, cv2.COLOR_BGR2GRAY)
+        self._latest_image_stamp = (msg.header.stamp.sec, msg.header.stamp.nanosec)
 
     def _on_detections(self, msg: Detection2DArray):
         detections = detections_msg_to_detections(msg)
         stamp = msg.header.stamp.sec + msg.header.stamp.nanosec * 1e-9
-        tracks = self.tracker.update(detections, timestamp=stamp)
+
+        global_motion = None
+        if self.motion_estimator is not None:
+            det_stamp_key = (msg.header.stamp.sec, msg.header.stamp.nanosec)
+            cur_gray = self._latest_image_gray if self._latest_image_stamp == det_stamp_key else None
+            # No exact-stamp image match yet (image callback hasn't fired, or arrived out
+            # of order) -> global_motion stays None, i.e. plain ByteTrack this frame. Never
+            # waits/blocks for the image to show up.
+            if cur_gray is not None and self._prev_gray is not None:
+                exclude_boxes = [d.bbox_xyxy for d in detections]
+                global_motion = self.motion_estimator.estimate(self._prev_gray, cur_gray, exclude_boxes=exclude_boxes)
+            if cur_gray is not None:
+                self._prev_gray = cur_gray
+
+        tracks = self.tracker.update(detections, timestamp=stamp, global_motion=global_motion)
         self.publisher.publish(tracks_to_msg(tracks, msg.header))
 
 
